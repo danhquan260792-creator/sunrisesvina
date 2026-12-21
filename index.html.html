@@ -1,0 +1,1798 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUN RISES VINA CO., LTD. | Gia công JIG & Chi tiết máy chính xác</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter, Roboto, Noto Sans KR & Noto Sans SC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Sans+SC:wght@400;500;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans KR', 'Noto Sans SC', 'Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#020617',
+                        },
+                        brand: {
+                            orange: '#f97316',
+                            hover: '#ea580c',
+                            amber: '#f59e0b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Nền lưới kỹ thuật công nghiệp sáng màu */
+        .tech-grid {
+            background-image:
+                linear-gradient(to right, rgba(30, 58, 95, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(30, 58, 95, 0.08) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        /* Hiệu ứng cuộn mượt & xuất hiện */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* CSS tối ưu khi in Hồ sơ năng lực */
+        @media print {
+            body * { visibility: hidden; }
+            #profile-print-area, #profile-print-area * { visibility: visible; }
+            #profile-print-area {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                box-shadow: none !important;
+                border: none !important;
+            }
+        }
+
+        /* ===== GIAO DIỆN SÁNG MÀU + LOGO SR ===== */
+        body {
+            background: #f7fafc;
+            color: #263548;
+        }
+        section:not(#trang-chu) {
+            scroll-margin-top: 88px;
+        }
+        h2 {
+            letter-spacing: -0.025em;
+        }
+        .sr-logo-box {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+        }
+        .product-card {
+            box-shadow: 0 5px 18px rgba(15, 45, 75, 0.045);
+        }
+        .product-card:hover {
+            box-shadow: 0 16px 30px rgba(15, 45, 75, 0.12);
+        }
+        .flag-icon {
+            width: 20px;
+            height: 14px;
+            border-radius: 2px;
+            object-fit: cover;
+            box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.12);
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-orange selection:text-white">
+
+    <!-- ==================== 1. HEADER CỐ ĐỊNH ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo SR & Tên công ty -->
+                <a href="#trang-chu" class="flex items-center gap-3 group shrink-0">
+                    <div class="sr-logo-box w-16 sm:w-20 h-11 sm:h-12 rounded-xl flex items-center justify-center px-2 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="46542253-2c04-49df-8801-ad45acbbb0d6.webp" alt="Logo SR Sun Rises Vina" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <div class="text-navy-900 font-extrabold text-xs sm:text-base tracking-wider leading-tight">SUN RISES VINA CO., LTD.</div>
+                        <div data-i18n="brand.tagline" class="text-brand-orange text-[10px] sm:text-xs font-semibold tracking-widest uppercase">Gia công JIG &amp; Chi tiết máy</div>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden xl:flex items-center gap-1">
+                    <a href="#trang-chu" data-i18n="nav.home" class="px-2.5 py-2 rounded-lg text-xs font-bold text-navy-900 hover:text-brand-orange transition-colors">TRANG CHỦ</a>
+                    <a href="#nang-luc" data-i18n="nav.cap" class="px-2.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-orange transition-colors">NĂNG LỰC SẢN XUẤT</a>
+                    <a href="#san-pham" data-i18n="nav.prod" class="px-2.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-orange transition-colors">SẢN PHẨM TIÊU BIỂU</a>
+                    <a href="#tin-tuc" data-i18n="nav.news" class="px-2.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-orange transition-colors">TIN TỨC &amp; HOẠT ĐỘNG</a>
+                    <a href="#tuyen-dung" data-i18n="nav.jobs" class="px-2.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-orange transition-colors">TUYỂN DỤNG</a>
+                    <a href="#lien-he" data-i18n="nav.contact" class="ml-1.5 px-4 py-2.5 rounded-xl text-xs font-bold bg-brand-orange hover:bg-brand-hover text-white shadow-md shadow-orange-500/20 transition-all hover:-translate-y-0.5">LIÊN HỆ</a>
+                </nav>
+
+                <!-- Bộ chọn ngôn ngữ & Nút Menu Mobile -->
+                <div class="flex items-center gap-2">
+                    <!-- Dropdown Ngôn ngữ Desktop/Tablet -->
+                    <div class="relative" id="lang-dropdown-wrapper">
+                        <button type="button" id="lang-dropdown-btn" aria-label="Chọn ngôn ngữ" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs font-bold text-navy-900 transition-colors">
+                            <span id="current-flag" class="inline-flex items-center"></span>
+                            <span id="current-lang-label" class="hidden sm:inline">Việt Nam</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] text-slate-500"></i>
+                        </button>
+
+                        <div id="lang-dropdown-menu" class="hidden absolute right-0 mt-2 w-44 bg-white rounded-xl shadow-xl border border-slate-200 py-1.5 z-50">
+                            <button type="button" data-lang="vi" class="lang-option w-full flex items-center justify-between px-3.5 py-2 text-xs font-semibold text-navy-900 hover:bg-orange-50 hover:text-brand-orange transition-colors">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="flag-icon" viewBox="0 0 30 20"><rect width="30" height="20" fill="#da251d"/><polygon points="15,4 16.76,9.41 22.46,9.41 17.85,12.76 19.61,18.18 15,14.83 10.39,18.18 12.15,12.76 7.54,9.41 13.24,9.41" fill="#ffff00"/></svg>
+                                    <span>Việt Nam</span>
+                                </span>
+                                <i class="fa-solid fa-check text-brand-orange lang-check"></i>
+                            </button>
+                            <button type="button" data-lang="en" class="lang-option w-full flex items-center justify-between px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-orange-50 hover:text-brand-orange transition-colors">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="flag-icon" viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>
+                                    <span>English (Anh)</span>
+                                </span>
+                                <i class="fa-solid fa-check text-brand-orange lang-check hidden"></i>
+                            </button>
+                            <button type="button" data-lang="ko" class="lang-option w-full flex items-center justify-between px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-orange-50 hover:text-brand-orange transition-colors">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="flag-icon" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="4.5" fill="#cd2e3a"/><path d="M10.5,10 a2.25,2.25 0 0,0 4.5,0 a2.25,2.25 0 0,1 4.5,0 a4.5,4.5 0 0,1 -9,0 Z" fill="#0047a0"/><g stroke="#000" stroke-width="1.1"><line x1="6.5" y1="4.5" x2="9" y2="3"/><line x1="7.3" y1="5.8" x2="9.8" y2="4.3"/><line x1="8.1" y1="7.1" x2="10.6" y2="5.6"/><line x1="21" y1="3" x2="23.5" y2="4.5"/><line x1="20.2" y1="4.3" x2="22.7" y2="5.8"/><line x1="19.4" y1="5.6" x2="21.9" y2="7.1"/><line x1="6.5" y1="15.5" x2="9" y2="17"/><line x1="7.3" y1="14.2" x2="9.8" y2="15.7"/><line x1="8.1" y1="12.9" x2="10.6" y2="14.4"/><line x1="21" y1="17" x2="23.5" y2="15.5"/><line x1="20.2" y1="15.7" x2="22.7" y2="14.2"/><line x1="19.4" y1="14.4" x2="21.9" y2="12.9"/></g></svg>
+                                    <span>한국어 (Hàn)</span>
+                                </span>
+                                <i class="fa-solid fa-check text-brand-orange lang-check hidden"></i>
+                            </button>
+                            <button type="button" data-lang="zh" class="lang-option w-full flex items-center justify-between px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-orange-50 hover:text-brand-orange transition-colors">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="flag-icon" viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2.5 5.88,5.21 8.73,5.21 6.42,6.88 7.3,9.59 5,7.92 2.7,9.59 3.58,6.88 1.27,5.21 4.12,5.21" fill="#ffde00"/><circle cx="10.5" cy="2.5" r="0.85" fill="#ffde00"/><circle cx="12.2" cy="4.5" r="0.85" fill="#ffde00"/><circle cx="12.2" cy="7.2" r="0.85" fill="#ffde00"/><circle cx="10.5" cy="9.2" r="0.85" fill="#ffde00"/></svg>
+                                    <span>中文 (Trung)</span>
+                                </span>
+                                <i class="fa-solid fa-check text-brand-orange lang-check hidden"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Nút Menu Mobile -->
+                    <button id="mobile-menu-btn" aria-label="Mở menu" class="xl:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 transition-colors">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 shadow-lg">
+            <div class="px-4 py-4 space-y-1">
+                <a href="#trang-chu" data-i18n="nav.home" class="mobile-link block px-4 py-3 rounded-xl text-sm font-bold text-navy-900 hover:bg-slate-50 hover:text-brand-orange">TRANG CHỦ</a>
+                <a href="#nang-luc" data-i18n="nav.cap" class="mobile-link block px-4 py-3 rounded-xl text-sm font-bold text-slate-600 hover:bg-slate-50 hover:text-brand-orange">NĂNG LỰC SẢN XUẤT</a>
+                <a href="#san-pham" data-i18n="nav.prod" class="mobile-link block px-4 py-3 rounded-xl text-sm font-bold text-slate-600 hover:bg-slate-50 hover:text-brand-orange">SẢN PHẨM TIÊU BIỂU</a>
+                <a href="#tin-tuc" data-i18n="nav.news" class="mobile-link block px-4 py-3 rounded-xl text-sm font-bold text-slate-600 hover:bg-slate-50 hover:text-brand-orange">TIN TỨC &amp; HOẠT ĐỘNG</a>
+                <a href="#tuyen-dung" data-i18n="nav.jobs" class="mobile-link block px-4 py-3 rounded-xl text-sm font-bold text-slate-600 hover:bg-slate-50 hover:text-brand-orange">TUYỂN DỤNG</a>
+                <a href="#lien-he" data-i18n="nav.quoteBtn" class="mobile-link block mt-2 px-4 py-3 rounded-xl text-sm font-bold text-center bg-brand-orange text-white hover:bg-brand-hover">LIÊN HỆ BÁO GIÁ</a>
+
+                <!-- Chọn nhanh ngôn ngữ trên mobile -->
+                <div class="pt-3 mt-3 border-t border-slate-200">
+                    <div data-i18n="nav.selectLang" class="px-4 pb-2 text-[11px] font-bold uppercase text-slate-400">Ngôn ngữ / Language</div>
+                    <div class="grid grid-cols-2 gap-2 px-2">
+                        <button type="button" data-lang="vi" class="lang-option flex items-center gap-2 px-3 py-2 rounded-lg border border-slate-200 text-xs font-bold text-navy-900 hover:border-brand-orange">
+                            <svg class="flag-icon" viewBox="0 0 30 20"><rect width="30" height="20" fill="#da251d"/><polygon points="15,4 16.76,9.41 22.46,9.41 17.85,12.76 19.61,18.18 15,14.83 10.39,18.18 12.15,12.76 7.54,9.41 13.24,9.41" fill="#ffff00"/></svg>
+                            <span>Việt Nam</span>
+                        </button>
+                        <button type="button" data-lang="en" class="lang-option flex items-center gap-2 px-3 py-2 rounded-lg border border-slate-200 text-xs font-bold text-navy-900 hover:border-brand-orange">
+                            <svg class="flag-icon" viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>
+                            <span>English</span>
+                        </button>
+                        <button type="button" data-lang="ko" class="lang-option flex items-center gap-2 px-3 py-2 rounded-lg border border-slate-200 text-xs font-bold text-navy-900 hover:border-brand-orange">
+                            <svg class="flag-icon" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="4.5" fill="#cd2e3a"/><path d="M10.5,10 a2.25,2.25 0 0,0 4.5,0 a2.25,2.25 0 0,1 4.5,0 a4.5,4.5 0 0,1 -9,0 Z" fill="#0047a0"/><g stroke="#000" stroke-width="1.1"><line x1="6.5" y1="4.5" x2="9" y2="3"/><line x1="7.3" y1="5.8" x2="9.8" y2="4.3"/><line x1="8.1" y1="7.1" x2="10.6" y2="5.6"/><line x1="21" y1="3" x2="23.5" y2="4.5"/><line x1="20.2" y1="4.3" x2="22.7" y2="5.8"/><line x1="19.4" y1="5.6" x2="21.9" y2="7.1"/><line x1="6.5" y1="15.5" x2="9" y2="17"/><line x1="7.3" y1="14.2" x2="9.8" y2="15.7"/><line x1="8.1" y1="12.9" x2="10.6" y2="14.4"/><line x1="21" y1="17" x2="23.5" y2="15.5"/><line x1="20.2" y1="15.7" x2="22.7" y2="14.2"/><line x1="19.4" y1="14.4" x2="21.9" y2="12.9"/></g></svg>
+                            <span>한국어</span>
+                        </button>
+                        <button type="button" data-lang="zh" class="lang-option flex items-center gap-2 px-3 py-2 rounded-lg border border-slate-200 text-xs font-bold text-navy-900 hover:border-brand-orange">
+                            <svg class="flag-icon" viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2.5 5.88,5.21 8.73,5.21 6.42,6.88 7.3,9.59 5,7.92 2.7,9.59 3.58,6.88 1.27,5.21 4.12,5.21" fill="#ffde00"/><circle cx="10.5" cy="2.5" r="0.85" fill="#ffde00"/><circle cx="12.2" cy="4.5" r="0.85" fill="#ffde00"/><circle cx="12.2" cy="7.2" r="0.85" fill="#ffde00"/><circle cx="10.5" cy="9.2" r="0.85" fill="#ffde00"/></svg>
+                            <span>中文</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. TRANG CHỦ (HERO BANNER) ==================== -->
+    <section id="trang-chu" class="relative pt-32 pb-20 lg:pt-36 lg:pb-24 bg-gradient-to-br from-[#f4f9ff] via-[#edf5fc] to-[#fff8f1] text-navy-900 overflow-hidden">
+        <div class="absolute inset-0 tech-grid pointer-events-none opacity-60"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-orange/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-sky-300/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Nội dung Hero -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-slate-200 text-brand-hover text-xs sm:text-sm font-semibold shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-brand-orange animate-pulse"></span>
+                        <span data-i18n="hero.badge">SUN RISES VINA CO., LTD. • HOẠT ĐỘNG TỪ 29/03/2017</span>
+                    </div>
+                    <h1 data-i18n-html="hero.title" class="text-3xl sm:text-5xl lg:text-[52px] font-black tracking-tight leading-tight text-navy-900">
+                        Chuyên gia gia công <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-brand-amber">JIG / Đồ gá</span> &amp; Chi tiết máy chính xác
+                    </h1>
+                    <p data-i18n="hero.desc" class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+                        Chuyên thiết kế máy tự động &amp; bán tự động, chế tạo JIG (kiểm tra, dán tape, lắp ráp), phay CNC 3 trục và gia công kim loại, nhựa kỹ thuật ESD; kiểm soát chất lượng 100% trước khi xuất xưởng.
+                    </p>
+                    <!-- 2 Nút hành động -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#nang-luc" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-brand-orange hover:bg-brand-hover text-white font-bold text-sm sm:text-base shadow-xl shadow-orange-500/20 transition-all hover:-translate-y-0.5">
+                            <i class="fa-solid fa-sliders"></i>
+                            <span data-i18n="hero.btnCap">Xem năng lực</span>
+                        </a>
+                        <a href="#lien-he" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-navy-900 font-bold text-sm sm:text-base shadow-sm transition-all">
+                            <i class="fa-solid fa-paper-plane text-brand-orange"></i>
+                            <span data-i18n="hero.btnQuote">Yêu cầu báo giá</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Khung Thông tin Kỹ thuật Tóm tắt -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/95 border border-slate-200 rounded-2xl p-6 shadow-xl backdrop-blur-sm space-y-5">
+                        <div class="flex items-center justify-between border-b border-slate-200 pb-3.5">
+                            <span class="text-xs font-mono text-navy-900 font-semibold"><i class="fa-solid fa-microchip mr-1.5 text-brand-orange"></i><span data-i18n="spec.header">THÔNG SỐ XƯỞNG • BẮC NINH</span></span>
+                            <span class="text-[11px] font-mono px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">QC PASSED ±0.01mm</span>
+                        </div>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                                <span data-i18n="spec.cnc" class="text-slate-600 font-medium">Phay CNC 3 trục</span>
+                                <span data-i18n="spec.cncVal" class="font-bold text-navy-900">14 máy</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                                <span data-i18n="spec.drill" class="text-slate-600 font-medium">Khoan / Taro đứng</span>
+                                <span data-i18n="spec.drillVal" class="font-bold text-navy-900">08 máy</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                                <span data-i18n="spec.qc" class="text-slate-600 font-medium">Đo kiểm 2D &amp; Biên dạng</span>
+                                <span data-i18n="spec.qcVal" class="font-bold text-navy-900">02 máy + 25+ dụng cụ</span>
+                            </div>
+                        </div>
+                        <div class="text-xs text-slate-600 pt-1">
+                            <span data-i18n="spec.matLabel">Vật liệu tiêu biểu:</span> <strong class="text-navy-900">AL6061, A7075, S45C, SKD11, SUS304, Bakelit ESD, Durostone, POM, PU</strong>.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Con số thống kê ấn tượng -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-14 pt-10 border-t border-slate-200/90">
+                <div class="bg-white/90 border border-slate-200 rounded-2xl p-5 shadow-sm">
+                    <div class="text-3xl sm:text-4xl font-extrabold text-brand-orange">2017</div>
+                    <div data-i18n="stat.s1" class="text-xs sm:text-sm text-slate-600 mt-1">Hoạt động từ 29/03/2017</div>
+                </div>
+                <div class="bg-white/90 border border-slate-200 rounded-2xl p-5 shadow-sm">
+                    <div class="text-3xl sm:text-4xl font-extrabold text-navy-900">1.200+</div>
+                    <div data-i18n="stat.s2" class="text-xs sm:text-sm text-slate-600 mt-1">Dự án JIG &amp; chi tiết máy</div>
+                </div>
+                <div class="bg-white/90 border border-slate-200 rounded-2xl p-5 shadow-sm">
+                    <div class="text-3xl sm:text-4xl font-extrabold text-brand-hover">±0.01mm</div>
+                    <div data-i18n="stat.s3" class="text-xs sm:text-sm text-slate-600 mt-1">Độ chính xác gia công</div>
+                </div>
+                <div class="bg-white/90 border border-slate-200 rounded-2xl p-5 shadow-sm">
+                    <div class="text-3xl sm:text-4xl font-extrabold text-emerald-600">99.5%</div>
+                    <div data-i18n="stat.s4" class="text-xs sm:text-sm text-slate-600 mt-1">Tỷ lệ giao hàng đúng hạn</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. NĂNG LỰC SẢN XUẤT ==================== -->
+    <section id="nang-luc" class="py-14 lg:py-18 bg-[#f1f6fa]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+                <span data-i18n="cap.sub" class="text-brand-orange font-bold text-xs sm:text-sm tracking-widest uppercase">Chuyên môn &amp; Thiết bị</span>
+                <h2 data-i18n="cap.title" class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">NĂNG LỰC SẢN XUẤT</h2>
+                <div class="w-20 h-1 bg-brand-orange mx-auto mt-4 rounded-full"></div>
+                <p data-i18n="cap.desc" class="text-slate-600 mt-4">Thiết kế máy tự động &amp; bán tự động, chế tạo JIG, phay CNC 3 trục và kiểm soát chất lượng.</p>
+            </div>
+
+            <!-- 4 Mảng năng lực chính -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12 reveal">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-orange/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-slate-100 text-brand-orange flex items-center justify-center text-xl mb-5 group-hover:bg-brand-orange group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3 data-i18n="cap.c1Title" class="text-base font-bold text-navy-900 mb-2">Thiết kế máy tự động &amp; bán tự động</h3>
+                    <p data-i18n="cap.c1Desc" class="text-sm text-slate-600 leading-relaxed">Tư vấn, thiết kế cơ khí, khí nén, cảm biến và chế tạo máy tự động, bán tự động tối ưu năng suất.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-orange/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-slate-100 text-brand-orange flex items-center justify-center text-xl mb-5 group-hover:bg-brand-orange group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 data-i18n="cap.c2Title" class="text-base font-bold text-navy-900 mb-2">Gia công JIG &amp; Đồ gá</h3>
+                    <p data-i18n="cap.c2Desc" class="text-sm text-slate-600 leading-relaxed">Chế tạo JIG kiểm tra, JIG dán tape, JIG lắp ráp, Carrier và đồ gá cho dây chuyền sản xuất.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-orange/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-slate-100 text-brand-orange flex items-center justify-center text-xl mb-5 group-hover:bg-brand-orange group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-cubes"></i>
+                    </div>
+                    <h3 data-i18n="cap.c3Title" class="text-base font-bold text-navy-900 mb-2">Phay CNC 3 trục</h3>
+                    <p data-i18n="cap.c3Desc" class="text-sm text-slate-600 leading-relaxed">Gia công chính xác biên dạng phức tạp, tấm đế đồ gá và các chi tiết máy độ chuẩn xác cao.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-orange/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-slate-100 text-brand-orange flex items-center justify-center text-xl mb-5 group-hover:bg-brand-orange group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                    </div>
+                    <h3 data-i18n="cap.c4Title" class="text-base font-bold text-navy-900 mb-2">Đo lường &amp; QC</h3>
+                    <p data-i18n="cap.c4Desc" class="text-sm text-slate-600 leading-relaxed">Thước panme, đồng hồ so, máy đo biên dạng/2D, kiểm tra chất lượng 100% trước khi xuất xưởng.</p>
+                </div>
+            </div>
+
+            <!-- Bảng Vật liệu & Danh mục Máy móc thiết bị -->
+            <div class="grid lg:grid-cols-12 gap-8 reveal">
+                <!-- Bảng danh sách Vật liệu gia công thế mạnh -->
+                <div class="lg:col-span-6 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                    <h3 class="text-lg font-bold text-navy-900 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-layer-group text-brand-orange"></i> <span data-i18n="mat.title">Vật liệu gia công thế mạnh</span>
+                    </h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead>
+                                <tr class="bg-slate-100 text-navy-900 border-b border-slate-200">
+                                    <th data-i18n="mat.col1" class="py-3 px-4 rounded-tl-lg font-semibold">Nhóm vật liệu</th>
+                                    <th data-i18n="mat.col2" class="py-3 px-4 rounded-tr-lg font-semibold">Mác vật liệu tiêu biểu</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr class="hover:bg-slate-50">
+                                    <td data-i18n="mat.g1" class="py-3.5 px-4 font-bold text-navy-900">Nhôm hợp kim</td>
+                                    <td class="py-3.5 px-4">
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-blue-50 text-blue-800 font-mono text-xs font-semibold border border-blue-200">AL6061</span>
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-blue-50 text-blue-800 font-mono text-xs font-semibold border border-blue-200">A7075</span>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50">
+                                    <td data-i18n="mat.g2" class="py-3.5 px-4 font-bold text-navy-900">Thép &amp; Inox</td>
+                                    <td class="py-3.5 px-4">
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-orange-50 text-orange-800 font-mono text-xs font-semibold border border-orange-200">S45C</span>
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-orange-50 text-orange-800 font-mono text-xs font-semibold border border-orange-200">SS400/Q235</span>
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-orange-50 text-orange-800 font-mono text-xs font-semibold border border-orange-200">SKD11</span>
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-orange-50 text-orange-800 font-mono text-xs font-semibold border border-orange-200">SUS304</span>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50">
+                                    <td data-i18n="mat.g3" class="py-3.5 px-4 font-bold text-navy-900">Nhựa kỹ thuật &amp; Composite</td>
+                                    <td class="py-3.5 px-4">
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-emerald-50 text-emerald-800 font-mono text-xs font-semibold border border-emerald-200">Bakelit ESD</span>
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-emerald-50 text-emerald-800 font-mono text-xs font-semibold border border-emerald-200">Durostone</span>
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-emerald-50 text-emerald-800 font-mono text-xs font-semibold border border-emerald-200">POM</span>
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-emerald-50 text-emerald-800 font-mono text-xs font-semibold border border-emerald-200">PU/Urethane</span>
+                                        <span class="inline-block px-2.5 py-1 m-0.5 rounded bg-emerald-50 text-emerald-800 font-mono text-xs font-semibold border border-emerald-200">Mica/PMMA ESD</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Danh mục Hệ thống máy móc & thiết bị -->
+                <div class="lg:col-span-6 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                    <h3 class="text-lg font-bold text-navy-900 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-industry text-brand-orange"></i> <span data-i18n="eq.title">Hệ thống máy móc &amp; thiết bị</span>
+                    </h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead>
+                                <tr class="bg-slate-100 text-navy-900 border-b border-slate-200">
+                                    <th data-i18n="eq.col1" class="py-3 px-4 rounded-tl-lg font-semibold">Tên thiết bị</th>
+                                    <th data-i18n="eq.col2" class="py-3 px-4 font-semibold text-center">Số lượng</th>
+                                    <th data-i18n="eq.col3" class="py-3 px-4 rounded-tr-lg font-semibold">Ghi chú</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr class="hover:bg-slate-50">
+                                    <td data-i18n="eq.r1" class="py-3 px-4 font-medium text-navy-900">Máy phay CNC 3 trục</td>
+                                    <td class="py-3 px-4 text-center font-bold text-brand-orange">14</td>
+                                    <td data-i18n="eq.r1Note" class="py-3 px-4 text-slate-600">Gia công nhôm, thép, nhựa kỹ thuật</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50">
+                                    <td data-i18n="eq.r2" class="py-3 px-4 font-medium text-navy-900">Máy khoan / taro đứng</td>
+                                    <td class="py-3 px-4 text-center font-bold text-brand-orange">08</td>
+                                    <td data-i18n="eq.r2Note" class="py-3 px-4 text-slate-600">Taro ren chính xác, khoan lỗ định vị</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50">
+                                    <td data-i18n="eq.r3" class="py-3 px-4 font-medium text-navy-900">Máy đo biên dạng / 2D</td>
+                                    <td class="py-3 px-4 text-center font-bold text-brand-orange">02</td>
+                                    <td data-i18n="eq.r3Note" class="py-3 px-4 text-slate-600">Kiểm tra kích thước &amp; biên dạng QC</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50">
+                                    <td data-i18n="eq.r4" class="py-3 px-4 font-medium text-navy-900">Bộ thước Panme &amp; Đồng hồ so</td>
+                                    <td class="py-3 px-4 text-center font-bold text-brand-orange">25+</td>
+                                    <td data-i18n="eq.r4Note" class="py-3 px-4 text-slate-600">Hiệu chuẩn định kỳ hàng năm</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. SẢN PHẨM (BỘ LỌC TƯƠNG TÁC) ==================== -->
+    <section id="san-pham" class="py-14 lg:py-18 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+                <span data-i18n="prod.sub" class="text-brand-orange font-bold text-xs sm:text-sm tracking-widest uppercase">Danh mục gia công &amp; thiết kế</span>
+                <h2 data-i18n="prod.title" class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">SẢN PHẨM TIÊU BIỂU</h2>
+                <div class="w-20 h-1 bg-brand-orange mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Bộ lọc tương tác -->
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12 reveal">
+                <button data-filter="all" data-i18n="prod.fAll" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-brand-orange text-white shadow-md transition-all">Tất cả</button>
+                <button data-filter="machine" data-i18n="prod.fMachine" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Máy tự động / Bán tự động</button>
+                <button data-filter="jig" data-i18n="prod.fJig" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">JIG / Đồ gá</button>
+                <button data-filter="part" data-i18n="prod.fPart" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Chi tiết máy</button>
+                <button data-filter="plastic" data-i18n="prod.fCarrier" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Carrier</button>
+            </div>
+
+            <!-- Lưới sản phẩm -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+                <!-- Card 1: Thiết kế máy tự động & bán tự động -->
+                <div class="product-card bg-slate-50 rounded-2xl p-5 border border-slate-200 hover:-translate-y-1 transition-all cursor-pointer flex flex-col justify-between" data-category="machine" data-product-key="p1" onclick="openProductModalByKey('p1')">
+                    <div>
+                        <div class="w-full h-44 rounded-xl bg-white border border-slate-200 overflow-hidden mb-4 flex items-center justify-center p-2">
+                            <img src="image_b7ed38.png" alt="Thiết kế máy tự động và bán tự động" class="w-full h-full object-contain">
+                        </div>
+                        <span data-i18n="p1.cat" class="inline-block text-[11px] font-bold uppercase px-2.5 py-1 rounded-md bg-purple-600 text-white mb-3">Máy tự động / Bán tự động</span>
+                        <h3 data-i18n="p1.title" class="font-bold text-lg text-navy-900 mb-2">Thiết kế máy tự động &amp; bán tự động</h3>
+                        <p data-i18n-html="p1.short" class="text-sm text-slate-600 mb-4">Khung nhôm / thép / inox • Cơ cấu đồng bộ chính xác: <strong class="text-brand-orange">±0.01 mm</strong></p>
+                    </div>
+                    <span class="text-xs font-bold text-navy-900 hover:text-brand-orange inline-flex items-center gap-1"><span data-i18n="prod.viewGallery">Xem chi tiết &amp; mẫu ảnh</span> <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <!-- Card 2: JIG kiểm tra -->
+                <div class="product-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:-translate-y-1 transition-all cursor-pointer flex flex-col justify-between" data-category="jig" data-product-key="p2" onclick="openProductModalByKey('p2')">
+                    <div>
+                        <span data-i18n="p2.cat" class="inline-block text-[11px] font-bold uppercase px-2.5 py-1 rounded-md bg-brand-orange text-white mb-4">JIG / Đồ gá</span>
+                        <h3 data-i18n="p2.title" class="font-bold text-lg text-navy-900 mb-2">JIG kiểm tra</h3>
+                        <p data-i18n-html="p2.short" class="text-sm text-slate-600 mb-4">Vật liệu: AL6061 / Durostone ESD • Độ chính xác: <strong class="text-brand-orange">±0.01 mm</strong></p>
+                    </div>
+                    <span class="text-xs font-bold text-navy-900 hover:text-brand-orange inline-flex items-center gap-1"><span data-i18n="prod.viewDetail">Xem chi tiết</span> <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <!-- Card 3: JIG dán tape -->
+                <div class="product-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:-translate-y-1 transition-all cursor-pointer flex flex-col justify-between" data-category="jig" data-product-key="p3" onclick="openProductModalByKey('p3')">
+                    <div>
+                        <span data-i18n="p3.cat" class="inline-block text-[11px] font-bold uppercase px-2.5 py-1 rounded-md bg-brand-orange text-white mb-4">JIG / Đồ gá</span>
+                        <h3 data-i18n="p3.title" class="font-bold text-lg text-navy-900 mb-2">JIG dán tape</h3>
+                        <p data-i18n-html="p3.short" class="text-sm text-slate-600 mb-4">Vật liệu: AL6061 / POM • Độ chính xác: <strong class="text-brand-orange">±0.015 mm</strong></p>
+                    </div>
+                    <span class="text-xs font-bold text-navy-900 hover:text-brand-orange inline-flex items-center gap-1"><span data-i18n="prod.viewDetail">Xem chi tiết</span> <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <!-- Card 4: JIG lắp ráp -->
+                <div class="product-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:-translate-y-1 transition-all cursor-pointer flex flex-col justify-between" data-category="jig" data-product-key="p4" onclick="openProductModalByKey('p4')">
+                    <div>
+                        <span data-i18n="p4.cat" class="inline-block text-[11px] font-bold uppercase px-2.5 py-1 rounded-md bg-brand-orange text-white mb-4">JIG / Đồ gá</span>
+                        <h3 data-i18n="p4.title" class="font-bold text-lg text-navy-900 mb-2">JIG lắp ráp</h3>
+                        <p data-i18n-html="p4.short" class="text-sm text-slate-600 mb-4">Vật liệu: AL6061 / S45C / POM • Độ chính xác: <strong class="text-brand-orange">±0.01 mm</strong></p>
+                    </div>
+                    <span class="text-xs font-bold text-navy-900 hover:text-brand-orange inline-flex items-center gap-1"><span data-i18n="prod.viewDetail">Xem chi tiết</span> <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <!-- Card 5: Carrier -->
+                <div class="product-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:-translate-y-1 transition-all cursor-pointer flex flex-col justify-between" data-category="plastic" data-product-key="p5" onclick="openProductModalByKey('p5')">
+                    <div>
+                        <span data-i18n="p5.cat" class="inline-block text-[11px] font-bold uppercase px-2.5 py-1 rounded-md bg-emerald-600 text-white mb-4">Carrier</span>
+                        <h3 data-i18n="p5.title" class="font-bold text-lg text-navy-900 mb-2">Carrier</h3>
+                        <p data-i18n-html="p5.short" class="text-sm text-slate-600 mb-4">Vật liệu: Durostone / Bakelit ESD • Độ chính xác: <strong class="text-brand-orange">±0.02 mm</strong></p>
+                    </div>
+                    <span class="text-xs font-bold text-navy-900 hover:text-brand-orange inline-flex items-center gap-1"><span data-i18n="prod.viewDetail">Xem chi tiết</span> <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+
+                <!-- Card 6: Chi tiết máy -->
+                <div class="product-card bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:-translate-y-1 transition-all cursor-pointer flex flex-col justify-between" data-category="part" data-product-key="p6" onclick="openProductModalByKey('p6')">
+                    <div>
+                        <span data-i18n="p6.cat" class="inline-block text-[11px] font-bold uppercase px-2.5 py-1 rounded-md bg-blue-600 text-white mb-4">Chi tiết máy</span>
+                        <h3 data-i18n="p6.title" class="font-bold text-lg text-navy-900 mb-2">Chi tiết máy</h3>
+                        <p data-i18n-html="p6.short" class="text-sm text-slate-600 mb-4">Vật liệu: AL6061 / S45C / SUS304 • Độ chính xác: <strong class="text-brand-orange">±0.01 mm</strong></p>
+                    </div>
+                    <span class="text-xs font-bold text-navy-900 hover:text-brand-orange inline-flex items-center gap-1"><span data-i18n="prod.viewDetail">Xem chi tiết</span> <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. TIN TỨC ==================== -->
+    <section id="tin-tuc" class="py-14 lg:py-18 bg-[#f1f6fa]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+                <span data-i18n="news.sub" class="text-brand-orange font-bold text-xs sm:text-sm tracking-widest uppercase">Cập nhật</span>
+                <h2 data-i18n="news.title" class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">TIN TỨC &amp; HOẠT ĐỘNG</h2>
+                <div class="w-20 h-1 bg-brand-orange mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 reveal">
+                <article class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-lg transition-all flex flex-col">
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span data-i18n="news.n1Tag" class="text-xs font-bold text-brand-orange uppercase">Hoạt động công ty</span>
+                        <span class="text-xs font-semibold text-slate-500">12/12/2026</span>
+                    </div>
+                    <h3 data-i18n="news.n1Title" class="font-bold text-lg text-navy-900 mb-2 leading-snug">Mở rộng dây chuyền phay CNC 3 trục đáp ứng đơn hàng JIG cuối năm</h3>
+                    <p data-i18n="news.n1Desc" class="text-sm text-slate-600 flex-1">Sun Rises Vina bổ sung thiết bị và tối ưu quy trình nhằm rút ngắn thời gian giao hàng cho khách hàng FDI.</p>
+                </article>
+
+                <article class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-lg transition-all flex flex-col">
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span data-i18n="news.n2Tag" class="text-xs font-bold text-emerald-600 uppercase">Tiêu chuẩn gia công</span>
+                        <span class="text-xs font-semibold text-slate-500">28/11/2026</span>
+                    </div>
+                    <h3 data-i18n="news.n2Title" class="font-bold text-lg text-navy-900 mb-2 leading-snug">Quy trình kiểm soát chất lượng QC 100% đối với đồ gá kiểm tra JIG</h3>
+                    <p data-i18n="news.n2Desc" class="text-sm text-slate-600 flex-1">Mọi chi tiết trước khi bàn giao đều được đo kiểm kỹ lưỡng bằng panme, đồng hồ so và máy đo 2D.</p>
+                </article>
+
+                <article class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-lg transition-all flex flex-col">
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span data-i18n="news.n3Tag" class="text-xs font-bold text-blue-600 uppercase">Vật liệu kỹ thuật</span>
+                        <span class="text-xs font-semibold text-slate-500">05/11/2026</span>
+                    </div>
+                    <h3 data-i18n="news.n3Title" class="font-bold text-lg text-navy-900 mb-2 leading-snug">Ứng dụng Bakelit ESD và Durostone trong gia công đồ gá điện tử</h3>
+                    <p data-i18n="news.n3Desc" class="text-sm text-slate-600 flex-1">So sánh ưu điểm chống tĩnh điện, chịu nhiệt và độ ổn định kích thước giữa các dòng nhựa kỹ thuật.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. TUYỂN DỤNG ==================== -->
+    <section id="tuyen-dung" class="py-14 lg:py-18 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+                <span data-i18n="jobs.sub" class="text-brand-orange font-bold text-xs sm:text-sm tracking-widest uppercase">Cơ hội nghề nghiệp</span>
+                <h2 data-i18n="jobs.title" class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">TUYỂN DỤNG</h2>
+                <div class="w-20 h-1 bg-brand-orange mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="space-y-4 max-w-4xl mx-auto reveal">
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-orange/50 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <span data-i18n="jobs.j1Meta" class="text-xs font-bold px-2.5 py-0.5 rounded bg-brand-orange/15 text-brand-orange">Toàn thời gian • SL: 02</span>
+                        <h3 data-i18n="jobs.j1Title" class="text-lg font-bold text-navy-900 mt-1.5">Kỹ sư Thiết kế Cơ khí JIG &amp; Máy tự động</h3>
+                        <p data-i18n-html="jobs.j1Desc" class="text-sm text-slate-600 mt-1">Thu nhập: <strong>15 - 25 triệu/tháng</strong> • Thành thạo AutoCAD, SolidWorks.</p>
+                    </div>
+                    <button onclick="openApplyModalByKey('j1Title')" data-i18n="jobs.applyBtn" class="shrink-0 px-5 py-3 rounded-xl bg-navy-900 hover:bg-brand-orange text-white font-bold text-sm transition-colors">
+                        Ứng tuyển ngay
+                    </button>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-orange/50 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <span data-i18n="jobs.j2Meta" class="text-xs font-bold px-2.5 py-0.5 rounded bg-brand-orange/15 text-brand-orange">Toàn thời gian • SL: 04</span>
+                        <h3 data-i18n="jobs.j2Title" class="text-lg font-bold text-navy-900 mt-1.5">Nhân viên Lập trình / Vận hành Phay CNC 3 trục</h3>
+                        <p data-i18n-html="jobs.j2Desc" class="text-sm text-slate-600 mt-1">Thu nhập: <strong>12 - 18 triệu/tháng</strong> • Đọc bản vẽ kỹ thuật, sử dụng thành thạo Mastercam là lợi thế.</p>
+                    </div>
+                    <button onclick="openApplyModalByKey('j2Title')" data-i18n="jobs.applyBtn" class="shrink-0 px-5 py-3 rounded-xl bg-navy-900 hover:bg-brand-orange text-white font-bold text-sm transition-colors">
+                        Ứng tuyển ngay
+                    </button>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-orange/50 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <span data-i18n="jobs.j3Meta" class="text-xs font-bold px-2.5 py-0.5 rounded bg-brand-orange/15 text-brand-orange">Toàn thời gian • SL: 02</span>
+                        <h3 data-i18n="jobs.j3Title" class="text-lg font-bold text-navy-900 mt-1.5">Nhân viên QC / QA</h3>
+                        <p data-i18n-html="jobs.j3Desc" class="text-sm text-slate-600 mt-1">Thu nhập: <strong>10 - 15 triệu/tháng</strong> • Thành thạo panme, đồng hồ so, máy đo 2D.</p>
+                    </div>
+                    <button onclick="openApplyModalByKey('j3Title')" data-i18n="jobs.applyBtn" class="shrink-0 px-5 py-3 rounded-xl bg-navy-900 hover:bg-brand-orange text-white font-bold text-sm transition-colors">
+                        Ứng tuyển ngay
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. LIÊN HỆ ==================== -->
+    <section id="lien-he" class="py-20 lg:py-24 bg-gradient-to-br from-[#edf4fa] via-[#f8fafc] to-[#fff8f1] text-navy-900 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span data-i18n="contact.sub" class="text-brand-orange font-bold text-xs sm:text-sm tracking-widest uppercase">Kết nối với chúng tôi</span>
+                        <h2 data-i18n="contact.title" class="text-3xl sm:text-4xl font-extrabold mt-2 text-navy-900">LIÊN HỆ BÁO GIÁ</h2>
+                        <div class="w-20 h-1 bg-brand-orange mt-4 rounded-full"></div>
+                    </div>
+                    <p data-i18n-html="contact.desc" class="text-slate-600 leading-relaxed">
+                        <strong>SUN RISES VINA CO., LTD.</strong> luôn sẵn sàng tiếp nhận bản vẽ và tư vấn thiết kế máy tự động/bán tự động, gia công JIG (kiểm tra, dán tape, lắp ráp) và chi tiết máy chính xác với chi phí tối ưu nhất.
+                    </p>
+                    <div class="space-y-4 pt-2 text-sm">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-brand-orange flex items-center justify-center shrink-0 shadow-sm"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <div data-i18n="contact.addrLabel" class="text-xs text-slate-500 uppercase font-semibold">Địa chỉ</div>
+                                <div data-i18n="contact.addrVal" class="font-medium mt-0.5 text-navy-900">Số 8, Tổ dân phố Đạo Ngạn 2, Phường Nếnh, Thành Phố Bắc Ninh, Việt Nam</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-brand-orange flex items-center justify-center shrink-0 shadow-sm"><i class="fa-solid fa-calendar-check"></i></div>
+                            <div>
+                                <div data-i18n="contact.estLabel" class="text-xs text-slate-500 uppercase font-semibold">Ngày hoạt động</div>
+                                <div class="font-bold text-navy-900 mt-0.5">2017-03-29 (29/03/2017)</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-brand-orange flex items-center justify-center shrink-0 shadow-sm"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <div data-i18n="contact.hotlineLabel" class="text-xs text-slate-500 uppercase font-semibold">Hotline</div>
+                                <a href="tel:0918618526" class="font-bold text-brand-orange hover:text-brand-hover transition-colors mt-0.5 inline-block">Mr. Hòa 0918618526</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-brand-orange flex items-center justify-center shrink-0 shadow-sm"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <div class="text-xs text-slate-500 uppercase font-semibold">Email</div>
+                                <a href="mailto:sunries29032017@gmail.com" class="font-medium text-navy-900 hover:text-brand-orange transition-colors mt-0.5 inline-block">sunries29032017@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-brand-orange flex items-center justify-center shrink-0 shadow-sm"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <div data-i18n="contact.hoursLabel" class="text-xs text-slate-500 uppercase font-semibold">Giờ làm việc</div>
+                                <div data-i18n="contact.hoursVal" class="font-medium mt-0.5 text-navy-900">Thứ 2 – Thứ 7: 08:00 – 17:30</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nút gọi điện trực tiếp & liên kết gửi mail nhanh -->
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <a href="tel:0918618526" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-navy-900 hover:bg-brand-orange text-white font-bold text-xs sm:text-sm shadow-sm transition-colors">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span data-i18n="contact.callBtn">Gọi: Mr. Hòa 0918618526</span>
+                        </a>
+                        <a href="mailto:sunries29032017@gmail.com?subject=Y%C3%AAu%20c%E1%BA%A7u%20b%C3%A1o%20gi%C3%A1%20-%20SUN%20RISES%20VINA" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white hover:bg-slate-50 text-navy-900 border border-slate-300 font-bold text-xs sm:text-sm shadow-sm transition-colors">
+                            <i class="fa-solid fa-envelope-open-text text-brand-orange"></i>
+                            <span data-i18n="contact.mailBtn">Gửi mail nhanh</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form liên hệ & yêu cầu báo giá -->
+                <div class="lg:col-span-7">
+                    <form id="contact-form" novalidate class="bg-white border border-slate-200 text-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl space-y-5">
+                        <h3 data-i18n="form.title" class="text-xl font-bold text-navy-900">Gửi yêu cầu báo giá</h3>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label data-i18n="form.nameLabel" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase">Họ và tên *</label>
+                                <input id="c-name" type="text" data-i18n-placeholder="form.namePh" placeholder="Nguyễn Văn A" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label data-i18n="form.phoneLabel" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase">Số điện thoại *</label>
+                                <input id="c-phone" type="tel" placeholder="0918618526" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm">
+                            </div>
+                        </div>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label data-i18n="form.emailLabel" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase">Email *</label>
+                                <input id="c-email" type="email" placeholder="sunries29032017@gmail.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label data-i18n="form.typeLabel" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase">Hạng mục quan tâm</label>
+                                <select id="c-type" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-orange outline-none text-sm">
+                                    <option data-i18n="form.opt1">Thiết kế máy tự động &amp; bán tự động</option>
+                                    <option data-i18n="form.opt2">JIG kiểm tra</option>
+                                    <option data-i18n="form.opt3">JIG dán tape</option>
+                                    <option data-i18n="form.opt4">JIG lắp ráp</option>
+                                    <option data-i18n="form.opt5">Carrier</option>
+                                    <option data-i18n="form.opt6">Chi tiết máy</option>
+                                    <option data-i18n="form.opt7">Yêu cầu khác</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label data-i18n="form.msgLabel" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase">Nội dung yêu cầu *</label>
+                            <textarea id="c-msg" rows="4" data-i18n-placeholder="form.msgPh" placeholder="Mô tả vật liệu, số lượng, yêu cầu kỹ thuật..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 rounded-xl bg-brand-orange hover:bg-brand-hover text-white font-bold text-sm sm:text-base shadow-lg shadow-orange-500/25 transition-all">
+                            <i class="fa-solid fa-paper-plane mr-2"></i> <span data-i18n="form.submit">Gửi yêu cầu báo giá</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. FOOTER SÁNG MÀU ==================== -->
+    <footer class="bg-white border-t border-slate-200 text-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div class="flex items-center gap-3.5">
+                    <div class="sr-logo-box w-20 h-12 rounded-xl flex items-center justify-center px-2 shrink-0 overflow-hidden">
+                        <img src="46542253-2c04-49df-8801-ad45acbbb0d6.webp" alt="Logo SR Sun Rises Vina" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <div class="font-extrabold text-sm sm:text-base text-navy-900 tracking-wider">SUN RISES VINA CO., LTD.</div>
+                        <div data-i18n="contact.addrVal" class="text-xs text-slate-600">Số 8, Tổ dân phố Đạo Ngạn 2, Phường Nếnh, Thành Phố Bắc Ninh, Việt Nam</div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3 text-xs font-bold">
+                    <button onclick="openProfileModal()" class="px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-brand-orange text-white transition-colors">
+                        <i class="fa-solid fa-file-pdf mr-1.5 text-brand-amber"></i> <span data-i18n="footer.profileBtn">Hồ sơ năng lực</span>
+                    </button>
+                    <a href="#lien-he" data-i18n="footer.quickQuote" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 border border-slate-200 transition-colors">
+                        Báo giá nhanh
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+                <span data-i18n="footer.copy">© 2026 SUN RISES VINA CO., LTD. • Ngày hoạt động: 2017-03-29</span>
+                <span>Hotline: <a href="tel:0918618526" class="hover:text-brand-orange transition-colors">Mr. Hòa 0918618526</a> • <a href="mailto:sunries29032017@gmail.com" class="hover:text-brand-orange transition-colors">sunries29032017@gmail.com</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL: HỒ SƠ NĂNG LỰC (PDF / IN) ==================== -->
+    <div id="profile-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+        <div id="profile-print-area" class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeProfileModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 p-1 print:hidden">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <div class="flex items-center gap-3 border-b border-slate-200 pb-4 mb-5">
+                <div class="w-12 h-12 rounded-xl bg-brand-orange text-white flex items-center justify-center text-xl">
+                    <i class="fa-solid fa-file-pdf"></i>
+                </div>
+                <div>
+                    <h3 data-i18n="profModal.title" class="text-xl font-extrabold text-navy-900">HỒ SƠ NĂNG LỰC</h3>
+                    <p class="text-xs font-bold text-brand-orange uppercase tracking-wider">SUN RISES VINA CO., LTD.</p>
+                </div>
+            </div>
+            <div class="space-y-4 text-sm text-slate-700 leading-relaxed">
+                <p data-i18n-html="profModal.p1"><strong>Ngày hoạt động:</strong> 2017-03-29 (29/03/2017)</p>
+                <p data-i18n-html="profModal.p2"><strong>Địa chỉ:</strong> Số 8, Tổ dân phố Đạo Ngạn 2, Phường Nếnh, Thành Phố Bắc Ninh, Việt Nam</p>
+                <p data-i18n-html="profModal.p3"><strong>Lĩnh vực cốt lõi:</strong> Thiết kế máy tự động &amp; bán tự động, gia công sản phẩm <strong>JIG (đồ gá: kiểm tra, dán tape, lắp ráp)</strong> và <strong>chi tiết máy chính xác</strong> theo bản vẽ khách hàng.</p>
+                <p data-i18n-html="profModal.p4"><strong>Năng lực công nghệ:</strong> Thiết kế máy tự động/bán tự động, phay CNC 3 trục, khoan/taro chính xác, gia công JIG kiểm tra, JIG dán tape, JIG lắp ráp, Carrier và đo kiểm QC 100% (panme, đồng hồ so, máy đo biên dạng/2D).</p>
+                <p data-i18n-html="profModal.p5"><strong>Vật liệu thế mạnh:</strong> Nhôm (AL6061, A7075), Thép/Inox (S45C, SS400/Q235, SKD11, SUS304), Nhựa kỹ thuật &amp; Composite (Bakelit ESD, Durostone, POM, PU/Urethane, Mica/PMMA chống tĩnh điện).</p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3 print:hidden">
+                <button onclick="window.print()" class="flex-1 py-3 px-4 rounded-xl bg-brand-orange hover:bg-brand-hover text-white font-bold text-sm transition">
+                    <i class="fa-solid fa-print mr-1.5"></i> <span data-i18n="profModal.printBtn">In / Lưu PDF</span>
+                </button>
+                <button onclick="closeProfileModal()" data-i18n="profModal.closeBtn" class="py-3 px-5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition">
+                    Đóng
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL: CHI TIẾT SẢN PHẨM ==================== -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-7 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeProductModal()" class="absolute top-4 right-4 text-slate-400 hover:text-navy-900 p-1">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <span id="pm-cat" class="text-[11px] font-bold uppercase px-2.5 py-1 rounded bg-brand-orange/15 text-brand-orange"></span>
+            <h3 id="pm-title" class="text-xl font-bold text-navy-900 mt-3 mb-2"></h3>
+
+            <!-- Khung hiển thị ảnh sản phẩm (nếu có) -->
+            <div id="pm-gallery" class="hidden mb-4">
+                <div class="w-full h-56 rounded-xl bg-slate-50 border border-slate-200 overflow-hidden flex items-center justify-center p-2 mb-2.5">
+                    <img id="pm-main-img" src="" alt="" class="w-full h-full object-contain">
+                </div>
+                <div id="pm-thumbs" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+            </div>
+
+            <p id="pm-desc" class="text-sm text-slate-600 leading-relaxed mb-4"></p>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-sm space-y-2 mb-5">
+                <div class="flex justify-between"><span data-i18n="prodModal.matLabel" class="text-slate-500">Vật liệu:</span><strong id="pm-mat" class="text-navy-900 text-right"></strong></div>
+                <div class="flex justify-between"><span data-i18n="prodModal.tolLabel" class="text-slate-500">Độ chính xác:</span><strong id="pm-tol" class="text-brand-orange"></strong></div>
+            </div>
+            <a href="#lien-he" onclick="closeProductModal()" data-i18n="prodModal.quoteBtn" class="block w-full text-center py-3 rounded-xl bg-navy-900 hover:bg-brand-orange text-white font-bold text-sm transition">
+                Yêu cầu báo giá sản phẩm này
+            </a>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL: ỨNG TUYỂN ==================== -->
+    <div id="apply-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
+            <button onclick="closeApplyModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 p-1">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <h3 data-i18n="applyModal.title" class="text-xl font-bold text-navy-900">Nộp hồ sơ ứng tuyển</h3>
+            <p id="apply-position" class="text-sm font-semibold text-brand-orange mt-1 mb-5"></p>
+            <form id="apply-form" class="space-y-4">
+                <div>
+                    <label data-i18n="applyModal.nameLabel" class="block text-xs font-bold text-slate-700 mb-1 uppercase">Họ và tên *</label>
+                    <input type="text" required data-i18n-placeholder="applyModal.namePh" placeholder="Nhập họ tên" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-orange outline-none text-sm">
+                </div>
+                <div>
+                    <label data-i18n="applyModal.phoneLabel" class="block text-xs font-bold text-slate-700 mb-1 uppercase">Số điện thoại *</label>
+                    <input type="tel" required placeholder="0918618526" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-orange outline-none text-sm">
+                </div>
+                <div>
+                    <label data-i18n="applyModal.cvLabel" class="block text-xs font-bold text-slate-700 mb-1 uppercase">Email / Link CV</label>
+                    <input type="text" data-i18n-placeholder="applyModal.cvPh" placeholder="sunries29032017@gmail.com hoặc link CV" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-orange outline-none text-sm">
+                </div>
+                <button type="submit" data-i18n="applyModal.submitBtn" class="w-full py-3 rounded-xl bg-navy-900 hover:bg-brand-orange text-white font-bold text-sm transition-colors">
+                    Gửi thông tin ứng tuyển
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST THÔNG BÁO ==================== -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-xl bg-navy-900 text-white shadow-2xl border border-slate-700 text-sm font-medium">
+        <i id="toast-icon" class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+        <span id="toast-msg">Thông báo</span>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Dữ liệu đa ngôn ngữ: Việt Nam (vi), Anh (en), Hàn (ko), Trung Quốc (zh)
+        const FLAGS = {
+            vi: `<svg class="flag-icon" viewBox="0 0 30 20"><rect width="30" height="20" fill="#da251d"/><polygon points="15,4 16.76,9.41 22.46,9.41 17.85,12.76 19.61,18.18 15,14.83 10.39,18.18 12.15,12.76 7.54,9.41 13.24,9.41" fill="#ffff00"/></svg>`,
+            en: `<svg class="flag-icon" viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>`,
+            ko: `<svg class="flag-icon" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="4.5" fill="#cd2e3a"/><path d="M10.5,10 a2.25,2.25 0 0,0 4.5,0 a2.25,2.25 0 0,1 4.5,0 a4.5,4.5 0 0,1 -9,0 Z" fill="#0047a0"/><g stroke="#000" stroke-width="1.1"><line x1="6.5" y1="4.5" x2="9" y2="3"/><line x1="7.3" y1="5.8" x2="9.8" y2="4.3"/><line x1="8.1" y1="7.1" x2="10.6" y2="5.6"/><line x1="21" y1="3" x2="23.5" y2="4.5"/><line x1="20.2" y1="4.3" x2="22.7" y2="5.8"/><line x1="19.4" y1="5.6" x2="21.9" y2="7.1"/><line x1="6.5" y1="15.5" x2="9" y2="17"/><line x1="7.3" y1="14.2" x2="9.8" y2="15.7"/><line x1="8.1" y1="12.9" x2="10.6" y2="14.4"/><line x1="21" y1="17" x2="23.5" y2="15.5"/><line x1="20.2" y1="15.7" x2="22.7" y2="14.2"/><line x1="19.4" y1="14.4" x2="21.9" y2="12.9"/></g></svg>`,
+            zh: `<svg class="flag-icon" viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2.5 5.88,5.21 8.73,5.21 6.42,6.88 7.3,9.59 5,7.92 2.7,9.59 3.58,6.88 1.27,5.21 4.12,5.21" fill="#ffde00"/><circle cx="10.5" cy="2.5" r="0.85" fill="#ffde00"/><circle cx="12.2" cy="4.5" r="0.85" fill="#ffde00"/><circle cx="12.2" cy="7.2" r="0.85" fill="#ffde00"/><circle cx="10.5" cy="9.2" r="0.85" fill="#ffde00"/></svg>`
+        };
+
+        const LANG_NAMES = {
+            vi: 'Việt Nam',
+            en: 'English',
+            ko: '한국어',
+            zh: '中文'
+        };
+
+        const I18N = {
+            vi: {
+                pageTitle: 'SUN RISES VINA CO., LTD. | Gia công JIG & Chi tiết máy chính xác',
+                'brand.tagline': 'Gia công JIG & Chi tiết máy',
+                'nav.home': 'TRANG CHỦ',
+                'nav.cap': 'NĂNG LỰC SẢN XUẤT',
+                'nav.prod': 'SẢN PHẨM TIÊU BIỂU',
+                'nav.news': 'TIN TỨC & HOẠT ĐỘNG',
+                'nav.jobs': 'TUYỂN DỤNG',
+                'nav.contact': 'LIÊN HỆ',
+                'nav.quoteBtn': 'LIÊN HỆ BÁO GIÁ',
+                'nav.selectLang': 'Ngôn ngữ / Language',
+                'hero.badge': 'SUN RISES VINA CO., LTD. • HOẠT ĐỘNG TỪ 29/03/2017',
+                'hero.title': 'Chuyên gia gia công <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-brand-amber">JIG / Đồ gá</span> &amp; Chi tiết máy chính xác',
+                'hero.desc': 'Chuyên thiết kế máy tự động & bán tự động, chế tạo JIG (kiểm tra, dán tape, lắp ráp), phay CNC 3 trục và gia công kim loại, nhựa kỹ thuật ESD; kiểm soát chất lượng 100% trước khi xuất xưởng.',
+                'hero.btnCap': 'Xem năng lực',
+                'hero.btnQuote': 'Yêu cầu báo giá',
+                'spec.header': 'THÔNG SỐ XƯỞNG • BẮC NINH',
+                'spec.cnc': 'Phay CNC 3 trục',
+                'spec.cncVal': '14 máy',
+                'spec.drill': 'Khoan / Taro đứng',
+                'spec.drillVal': '08 máy',
+                'spec.qc': 'Đo kiểm 2D & Biên dạng',
+                'spec.qcVal': '02 máy + 25+ dụng cụ',
+                'spec.matLabel': 'Vật liệu tiêu biểu:',
+                'stat.s1': 'Hoạt động từ 29/03/2017',
+                'stat.s2': 'Dự án JIG & chi tiết máy',
+                'stat.s3': 'Độ chính xác gia công',
+                'stat.s4': 'Tỷ lệ giao hàng đúng hạn',
+                'cap.sub': 'Chuyên môn & Thiết bị',
+                'cap.title': 'NĂNG LỰC SẢN XUẤT',
+                'cap.desc': 'Thiết kế máy tự động & bán tự động, chế tạo JIG, phay CNC 3 trục và kiểm soát chất lượng.',
+                'cap.c1Title': 'Thiết kế máy tự động & bán tự động',
+                'cap.c1Desc': 'Tư vấn, thiết kế cơ khí, khí nén, cảm biến và chế tạo máy tự động, bán tự động tối ưu năng suất.',
+                'cap.c2Title': 'Gia công JIG & Đồ gá',
+                'cap.c2Desc': 'Chế tạo JIG kiểm tra, JIG dán tape, JIG lắp ráp, Carrier và đồ gá cho dây chuyền sản xuất.',
+                'cap.c3Title': 'Phay CNC 3 trục',
+                'cap.c3Desc': 'Gia công chính xác biên dạng phức tạp, tấm đế đồ gá và các chi tiết máy độ chuẩn xác cao.',
+                'cap.c4Title': 'Đo lường & QC',
+                'cap.c4Desc': 'Thước panme, đồng hồ so, máy đo biên dạng/2D, kiểm tra chất lượng 100% trước khi xuất xưởng.',
+                'mat.title': 'Vật liệu gia công thế mạnh',
+                'mat.col1': 'Nhóm vật liệu',
+                'mat.col2': 'Mác vật liệu tiêu biểu',
+                'mat.g1': 'Nhôm hợp kim',
+                'mat.g2': 'Thép & Inox',
+                'mat.g3': 'Nhựa kỹ thuật & Composite',
+                'eq.title': 'Hệ thống máy móc & thiết bị',
+                'eq.col1': 'Tên thiết bị',
+                'eq.col2': 'Số lượng',
+                'eq.col3': 'Ghi chú',
+                'eq.r1': 'Máy phay CNC 3 trục',
+                'eq.r1Note': 'Gia công nhôm, thép, nhựa kỹ thuật',
+                'eq.r2': 'Máy khoan / taro đứng',
+                'eq.r2Note': 'Taro ren chính xác, khoan lỗ định vị',
+                'eq.r3': 'Máy đo biên dạng / 2D',
+                'eq.r3Note': 'Kiểm tra kích thước & biên dạng QC',
+                'eq.r4': 'Bộ thước Panme & Đồng hồ so',
+                'eq.r4Note': 'Hiệu chuẩn định kỳ hàng năm',
+                'prod.sub': 'Danh mục gia công & thiết kế',
+                'prod.title': 'SẢN PHẨM TIÊU BIỂU',
+                'prod.fAll': 'Tất cả',
+                'prod.fMachine': 'Máy tự động / Bán tự động',
+                'prod.fJig': 'JIG / Đồ gá',
+                'prod.fPart': 'Chi tiết máy',
+                'prod.fCarrier': 'Carrier',
+                'prod.viewGallery': 'Xem chi tiết & mẫu ảnh',
+                'prod.viewDetail': 'Xem chi tiết',
+                'p1.cat': 'Máy tự động / Bán tự động',
+                'p1.title': 'Thiết kế máy tự động & bán tự động',
+                'p1.short': 'Khung nhôm / thép / inox • Cơ cấu đồng bộ chính xác: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p1.mat': 'AL6061 / S45C / SUS304 / Khí nén - Cảm biến',
+                'p1.desc': 'Thiết kế và chế tạo máy tự động, bán tự động theo yêu cầu dây chuyền sản xuất, lắp ráp, dán tape và kiểm tra bán thành phẩm/thành phẩm.',
+                'p2.cat': 'JIG / Đồ gá',
+                'p2.title': 'JIG kiểm tra',
+                'p2.short': 'Vật liệu: AL6061 / Durostone ESD • Độ chính xác: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p2.mat': 'AL6061 / Durostone ESD',
+                'p2.desc': 'Đồ gá kiểm tra chuyên dụng với chốt định vị chính xác cao, kiểm soát kích thước, biên dạng và chất lượng sản phẩm trên dây chuyền sản xuất.',
+                'p3.cat': 'JIG / Đồ gá',
+                'p3.title': 'JIG dán tape',
+                'p3.short': 'Vật liệu: AL6061 / POM • Độ chính xác: <strong class="text-brand-orange">±0.015 mm</strong>',
+                'p3.mat': 'AL6061 / POM / Bakelit ESD',
+                'p3.desc': 'Đồ gá định vị hỗ trợ thao tác dán băng keo (tape) nhanh chóng, chuẩn xác, giảm thiểu sai lệch và chống tĩnh điện cho công đoạn lắp ráp.',
+                'p4.cat': 'JIG / Đồ gá',
+                'p4.title': 'JIG lắp ráp',
+                'p4.short': 'Vật liệu: AL6061 / S45C / POM • Độ chính xác: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p4.mat': 'AL6061 / S45C / POM / Bakelit ESD',
+                'p4.desc': 'Đồ gá lắp ráp cơ khí & linh kiện điện tử với cơ cấu kẹp định vị chắc chắn, chống nhầm lẫn chiều lắp và tăng tốc độ thao tác.',
+                'p5.cat': 'Carrier',
+                'p5.title': 'Carrier',
+                'p5.short': 'Vật liệu: Durostone / Bakelit ESD • Độ chính xác: <strong class="text-brand-orange">±0.02 mm</strong>',
+                'p5.mat': 'Durostone / Bakelit ESD / AL6061',
+                'p5.desc': 'Khay đỡ và vận chuyển (Carrier) chống tĩnh điện, chịu nhiệt độ cao, đảm bảo độ ổn định kích thước trên dây chuyền SMT và lắp ráp.',
+                'p6.cat': 'Chi tiết máy',
+                'p6.title': 'Chi tiết máy',
+                'p6.short': 'Vật liệu: AL6061 / S45C / SUS304 • Độ chính xác: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p6.mat': 'AL6061 / S45C / SKD11 / SUS304',
+                'p6.desc': 'Gia công phay CNC 3 trục các chi tiết máy chính xác theo bản vẽ kỹ thuật, đáp ứng dung sai lắp ghép khắt khe cho dây chuyền sản xuất.',
+                'news.sub': 'Cập nhật',
+                'news.title': 'TIN TỨC & HOẠT ĐỘNG',
+                'news.n1Tag': 'Hoạt động công ty',
+                'news.n1Title': 'Mở rộng dây chuyền phay CNC 3 trục đáp ứng đơn hàng JIG cuối năm',
+                'news.n1Desc': 'Sun Rises Vina bổ sung thiết bị và tối ưu quy trình nhằm rút ngắn thời gian giao hàng cho khách hàng FDI.',
+                'news.n2Tag': 'Tiêu chuẩn gia công',
+                'news.n2Title': 'Quy trình kiểm soát chất lượng QC 100% đối với đồ gá kiểm tra JIG',
+                'news.n2Desc': 'Mọi chi tiết trước khi bàn giao đều được đo kiểm kỹ lưỡng bằng panme, đồng hồ so và máy đo 2D.',
+                'news.n3Tag': 'Vật liệu kỹ thuật',
+                'news.n3Title': 'Ứng dụng Bakelit ESD và Durostone trong gia công đồ gá điện tử',
+                'news.n3Desc': 'So sánh ưu điểm chống tĩnh điện, chịu nhiệt và độ ổn định kích thước giữa các dòng nhựa kỹ thuật.',
+                'jobs.sub': 'Cơ hội nghề nghiệp',
+                'jobs.title': 'TUYỂN DỤNG',
+                'jobs.j1Meta': 'Toàn thời gian • SL: 02',
+                'jobs.j1Title': 'Kỹ sư Thiết kế Cơ khí JIG & Máy tự động',
+                'jobs.j1Desc': 'Thu nhập: <strong>15 - 25 triệu/tháng</strong> • Thành thạo AutoCAD, SolidWorks.',
+                'jobs.j2Meta': 'Toàn thời gian • SL: 04',
+                'jobs.j2Title': 'Nhân viên Lập trình / Vận hành Phay CNC 3 trục',
+                'jobs.j2Desc': 'Thu nhập: <strong>12 - 18 triệu/tháng</strong> • Đọc bản vẽ kỹ thuật, sử dụng thành thạo Mastercam là lợi thế.',
+                'jobs.j3Meta': 'Toàn thời gian • SL: 02',
+                'jobs.j3Title': 'Nhân viên QC / QA',
+                'jobs.j3Desc': 'Thu nhập: <strong>10 - 15 triệu/tháng</strong> • Thành thạo panme, đồng hồ so, máy đo 2D.',
+                'jobs.applyBtn': 'Ứng tuyển ngay',
+                'contact.sub': 'Kết nối với chúng tôi',
+                'contact.title': 'LIÊN HỆ BÁO GIÁ',
+                'contact.desc': '<strong>SUN RISES VINA CO., LTD.</strong> luôn sẵn sàng tiếp nhận bản vẽ và tư vấn thiết kế máy tự động/bán tự động, gia công JIG (kiểm tra, dán tape, lắp ráp) và chi tiết máy chính xác với chi phí tối ưu nhất.',
+                'contact.addrLabel': 'Địa chỉ',
+                'contact.addrVal': 'Số 8, Tổ dân phố Đạo Ngạn 2, Phường Nếnh, Thành Phố Bắc Ninh, Việt Nam',
+                'contact.estLabel': 'Ngày hoạt động',
+                'contact.hotlineLabel': 'Hotline',
+                'contact.hoursLabel': 'Giờ làm việc',
+                'contact.hoursVal': 'Thứ 2 – Thứ 7: 08:00 – 17:30',
+                'contact.callBtn': 'Gọi: Mr. Hòa 0918618526',
+                'contact.mailBtn': 'Gửi mail nhanh',
+                'form.title': 'Gửi yêu cầu báo giá',
+                'form.nameLabel': 'Họ và tên *',
+                'form.namePh': 'Nguyễn Văn A',
+                'form.phoneLabel': 'Số điện thoại *',
+                'form.emailLabel': 'Email *',
+                'form.typeLabel': 'Hạng mục quan tâm',
+                'form.opt1': 'Thiết kế máy tự động & bán tự động',
+                'form.opt2': 'JIG kiểm tra',
+                'form.opt3': 'JIG dán tape',
+                'form.opt4': 'JIG lắp ráp',
+                'form.opt5': 'Carrier',
+                'form.opt6': 'Chi tiết máy',
+                'form.opt7': 'Yêu cầu khác',
+                'form.msgLabel': 'Nội dung yêu cầu *',
+                'form.msgPh': 'Mô tả vật liệu, số lượng, yêu cầu kỹ thuật...',
+                'form.submit': 'Gửi yêu cầu báo giá',
+                'footer.profileBtn': 'Hồ sơ năng lực',
+                'footer.quickQuote': 'Báo giá nhanh',
+                'footer.copy': '© 2026 SUN RISES VINA CO., LTD. • Ngày hoạt động: 2017-03-29',
+                'profModal.title': 'HỒ SƠ NĂNG LỰC',
+                'profModal.p1': '<strong>Ngày hoạt động:</strong> 2017-03-29 (29/03/2017)',
+                'profModal.p2': '<strong>Địa chỉ:</strong> Số 8, Tổ dân phố Đạo Ngạn 2, Phường Nếnh, Thành Phố Bắc Ninh, Việt Nam',
+                'profModal.p3': '<strong>Lĩnh vực cốt lõi:</strong> Thiết kế máy tự động &amp; bán tự động, gia công sản phẩm <strong>JIG (đồ gá: kiểm tra, dán tape, lắp ráp)</strong> và <strong>chi tiết máy chính xác</strong> theo bản vẽ khách hàng.',
+                'profModal.p4': '<strong>Năng lực công nghệ:</strong> Thiết kế máy tự động/bán tự động, phay CNC 3 trục, khoan/taro chính xác, gia công JIG kiểm tra, JIG dán tape, JIG lắp ráp, Carrier và đo kiểm QC 100% (panme, đồng hồ so, máy đo biên dạng/2D).',
+                'profModal.p5': '<strong>Vật liệu thế mạnh:</strong> Nhôm (AL6061, A7075), Thép/Inox (S45C, SS400/Q235, SKD11, SUS304), Nhựa kỹ thuật &amp; Composite (Bakelit ESD, Durostone, POM, PU/Urethane, Mica/PMMA chống tĩnh điện).',
+                'profModal.printBtn': 'In / Lưu PDF',
+                'profModal.closeBtn': 'Đóng',
+                'prodModal.matLabel': 'Vật liệu:',
+                'prodModal.tolLabel': 'Độ chính xác:',
+                'prodModal.quoteBtn': 'Yêu cầu báo giá sản phẩm này',
+                'applyModal.title': 'Nộp hồ sơ ứng tuyển',
+                'applyModal.posPrefix': 'Vị trí: ',
+                'applyModal.nameLabel': 'Họ và tên *',
+                'applyModal.namePh': 'Nhập họ tên',
+                'applyModal.phoneLabel': 'Số điện thoại *',
+                'applyModal.cvLabel': 'Email / Link CV',
+                'applyModal.cvPh': 'sunries29032017@gmail.com hoặc link CV',
+                'applyModal.submitBtn': 'Gửi thông tin ứng tuyển',
+                'toast.applyOk': 'Gửi hồ sơ ứng tuyển thành công! Bộ phận Nhân sự sẽ liên hệ sớm.',
+                'toast.reqFields': 'Vui lòng điền đầy đủ các thông tin bắt buộc (*).',
+                'toast.badEmail': 'Địa chỉ email không hợp lệ.',
+                'toast.quoteOk': 'Đã gửi yêu cầu báo giá thành công! Chúng tôi sẽ phản hồi trong 24 giờ.'
+            },
+            en: {
+                pageTitle: 'SUN RISES VINA CO., LTD. | Precision JIG & Machine Parts Manufacturing',
+                'brand.tagline': 'Precision JIG & Machine Parts',
+                'nav.home': 'HOME',
+                'nav.cap': 'CAPABILITIES',
+                'nav.prod': 'PRODUCTS',
+                'nav.news': 'NEWS & ACTIVITIES',
+                'nav.jobs': 'CAREERS',
+                'nav.contact': 'CONTACT',
+                'nav.quoteBtn': 'REQUEST A QUOTE',
+                'nav.selectLang': 'Language',
+                'hero.badge': 'SUN RISES VINA CO., LTD. • ESTABLISHED 29/03/2017',
+                'hero.title': 'Specialist in <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-brand-amber">JIG / Fixtures</span> &amp; Precision Machine Parts',
+                'hero.desc': 'Specializing in automated & semi-automated machine design, JIG fabrication (inspection, taping, assembly), 3-axis CNC milling of metals & ESD engineering plastics with 100% QC inspection prior to delivery.',
+                'hero.btnCap': 'Our Capabilities',
+                'hero.btnQuote': 'Request a Quote',
+                'spec.header': 'WORKSHOP SPECS • BAC NINH',
+                'spec.cnc': '3-Axis CNC Milling',
+                'spec.cncVal': '14 units',
+                'spec.drill': 'Upright Drilling / Tapping',
+                'spec.drillVal': '08 units',
+                'spec.qc': '2D & Profile Measurement',
+                'spec.qcVal': '02 units + 25+ gauges',
+                'spec.matLabel': 'Key Materials:',
+                'stat.s1': 'Operating since 29/03/2017',
+                'stat.s2': 'JIG & precision part projects',
+                'stat.s3': 'Machining tolerance',
+                'stat.s4': 'On-time delivery rate',
+                'cap.sub': 'Expertise & Equipment',
+                'cap.title': 'PRODUCTION CAPABILITIES',
+                'cap.desc': 'Automated & semi-automated machine design, JIG fabrication, 3-axis CNC milling, and strict quality control.',
+                'cap.c1Title': 'Auto & Semi-Auto Machine Design',
+                'cap.c1Desc': 'Consulting, mechanical/pneumatic/sensor design, and manufacturing custom automated machines to boost productivity.',
+                'cap.c2Title': 'JIG & Fixture Machining',
+                'cap.c2Desc': 'Fabricating inspection JIGs, tape-applying JIGs, assembly JIGs, Carriers, and production line fixtures.',
+                'cap.c3Title': '3-Axis CNC Milling',
+                'cap.c3Desc': 'High-precision machining of complex profiles, fixture base plates, and tight-tolerance machine parts.',
+                'cap.c4Title': 'Metrology & QC',
+                'cap.c4Desc': 'Micrometers, dial indicators, 2D/profile projectors with 100% quality inspection before shipment.',
+                'mat.title': 'Core Machining Materials',
+                'mat.col1': 'Material Group',
+                'mat.col2': 'Standard Grades',
+                'mat.g1': 'Aluminum Alloys',
+                'mat.g2': 'Steel & Stainless Steel',
+                'mat.g3': 'Engineering Plastics & Composites',
+                'eq.title': 'Machinery & Inspection Equipment',
+                'eq.col1': 'Equipment Name',
+                'eq.col2': 'Qty',
+                'eq.col3': 'Notes',
+                'eq.r1': '3-Axis CNC Milling Machine',
+                'eq.r1Note': 'Machining aluminum, steel & engineering plastics',
+                'eq.r2': 'Upright Drilling / Tapping Machine',
+                'eq.r2Note': 'Precision thread tapping & dowel pin hole drilling',
+                'eq.r3': '2D / Profile Measuring System',
+                'eq.r3Note': 'QC dimensional & contour verification',
+                'eq.r4': 'Micrometers & Dial Gauges',
+                'eq.r4Note': 'Calibrated annually',
+                'prod.sub': 'Design & Machining Portfolio',
+                'prod.title': 'FEATURED PRODUCTS',
+                'prod.fAll': 'All',
+                'prod.fMachine': 'Auto / Semi-Auto Machines',
+                'prod.fJig': 'JIG / Fixtures',
+                'prod.fPart': 'Machine Parts',
+                'prod.fCarrier': 'Carrier',
+                'prod.viewGallery': 'View details & photos',
+                'prod.viewDetail': 'View details',
+                'p1.cat': 'Auto / Semi-Auto Machines',
+                'p1.title': 'Auto & Semi-Auto Machine Design',
+                'p1.short': 'Aluminum / steel / SUS frame • Synchronized precision: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p1.mat': 'AL6061 / S45C / SUS304 / Pneumatics - Sensors',
+                'p1.desc': 'Custom design and manufacturing of automated and semi-automated machines for assembly, taping, and product inspection lines.',
+                'p2.cat': 'JIG / Fixtures',
+                'p2.title': 'Inspection JIG',
+                'p2.short': 'Material: AL6061 / Durostone ESD • Accuracy: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p2.mat': 'AL6061 / Durostone ESD',
+                'p2.desc': 'Dedicated inspection fixtures with high-precision locating pins to verify dimensions, profiles, and quality on production lines.',
+                'p3.cat': 'JIG / Fixtures',
+                'p3.title': 'Tape-Applying JIG',
+                'p3.short': 'Material: AL6061 / POM • Accuracy: <strong class="text-brand-orange">±0.015 mm</strong>',
+                'p3.mat': 'AL6061 / POM / ESD Bakelite',
+                'p3.desc': 'Precision locating fixtures enabling fast, accurate, anti-static tape application during electronic and mechanical assembly.',
+                'p4.cat': 'JIG / Fixtures',
+                'p4.title': 'Assembly JIG',
+                'p4.short': 'Material: AL6061 / S45C / POM • Accuracy: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p4.mat': 'AL6061 / S45C / POM / ESD Bakelite',
+                'p4.desc': 'Mechanical & electronics assembly fixtures with rigid clamping, poka-yoke orientation, and faster operator cycle times.',
+                'p5.cat': 'Carrier',
+                'p5.title': 'Carrier',
+                'p5.short': 'Material: Durostone / ESD Bakelite • Accuracy: <strong class="text-brand-orange">±0.02 mm</strong>',
+                'p5.mat': 'Durostone / ESD Bakelite / AL6061',
+                'p5.desc': 'Anti-static, high-temperature resistant Carriers ensuring dimensional stability across SMT and assembly lines.',
+                'p6.cat': 'Machine Parts',
+                'p6.title': 'Precision Machine Parts',
+                'p6.short': 'Material: AL6061 / S45C / SUS304 • Accuracy: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p6.mat': 'AL6061 / S45C / SKD11 / SUS304',
+                'p6.desc': '3-axis CNC milled precision mechanical components built strictly to customer drawings and tight assembly tolerances.',
+                'news.sub': 'Updates',
+                'news.title': 'NEWS & ACTIVITIES',
+                'news.n1Tag': 'Company News',
+                'news.n1Title': 'Expanding 3-Axis CNC Milling Line to Meet Year-End JIG Demand',
+                'news.n1Desc': 'Sun Rises Vina added new equipment and streamlined workflows to shorten lead times for FDI customers.',
+                'news.n2Tag': 'Quality Standards',
+                'news.n2Title': '100% QC Inspection Workflow for Precision Inspection JIGs',
+                'news.n2Desc': 'Every part is thoroughly verified with micrometers, dial gauges, and 2D vision measuring machines before delivery.',
+                'news.n3Tag': 'Engineering Materials',
+                'news.n3Title': 'Applying ESD Bakelite and Durostone in Electronics Fixtures',
+                'news.n3Desc': 'Comparing anti-static performance, heat resistance, and dimensional stability across engineering plastics.',
+                'jobs.sub': 'Career Opportunities',
+                'jobs.title': 'RECRUITMENT',
+                'jobs.j1Meta': 'Full-time • Qty: 02',
+                'jobs.j1Title': 'Mechanical Design Engineer (JIG & Automation)',
+                'jobs.j1Desc': 'Salary: <strong>15 - 25M VND/month</strong> • Proficient in AutoCAD and SolidWorks.',
+                'jobs.j2Meta': 'Full-time • Qty: 04',
+                'jobs.j2Title': '3-Axis CNC Programmer / Operator',
+                'jobs.j2Desc': 'Salary: <strong>12 - 18M VND/month</strong> • Technical drawing reading; Mastercam proficiency is a plus.',
+                'jobs.j3Meta': 'Full-time • Qty: 02',
+                'jobs.j3Title': 'QC / QA Inspector',
+                'jobs.j3Desc': 'Salary: <strong>10 - 15M VND/month</strong> • Experienced with micrometers, dial gauges, and 2D measuring machines.',
+                'jobs.applyBtn': 'Apply Now',
+                'contact.sub': 'Connect With Us',
+                'contact.title': 'CONTACT & QUOTATION',
+                'contact.desc': '<strong>SUN RISES VINA CO., LTD.</strong> is ready to review your drawings and provide cost-effective solutions for automated machines, JIGs (inspection, taping, assembly), and precision parts.',
+                'contact.addrLabel': 'Address',
+                'contact.addrVal': 'No. 8, Dao Ngan 2 Residential Group, Nenh Ward, Bac Ninh City, Vietnam',
+                'contact.estLabel': 'Established Date',
+                'contact.hotlineLabel': 'Hotline',
+                'contact.hoursLabel': 'Working Hours',
+                'contact.hoursVal': 'Mon – Sat: 08:00 – 17:30',
+                'contact.callBtn': 'Call: Mr. Hòa 0918618526',
+                'contact.mailBtn': 'Quick Email',
+                'form.title': 'Send Quotation Request',
+                'form.nameLabel': 'Full Name *',
+                'form.namePh': 'John Doe',
+                'form.phoneLabel': 'Phone Number *',
+                'form.emailLabel': 'Email *',
+                'form.typeLabel': 'Category of Interest',
+                'form.opt1': 'Auto & Semi-Auto Machine Design',
+                'form.opt2': 'Inspection JIG',
+                'form.opt3': 'Tape-Applying JIG',
+                'form.opt4': 'Assembly JIG',
+                'form.opt5': 'Carrier',
+                'form.opt6': 'Precision Machine Parts',
+                'form.opt7': 'Other Request',
+                'form.msgLabel': 'Project Details *',
+                'form.msgPh': 'Specify materials, quantity, technical requirements...',
+                'form.submit': 'Submit Quotation Request',
+                'footer.profileBtn': 'Company Profile',
+                'footer.quickQuote': 'Quick Quote',
+                'footer.copy': '© 2026 SUN RISES VINA CO., LTD. • Operating since: 2017-03-29',
+                'profModal.title': 'COMPANY PROFILE',
+                'profModal.p1': '<strong>Operating Since:</strong> 2017-03-29 (29/03/2017)',
+                'profModal.p2': '<strong>Address:</strong> No. 8, Dao Ngan 2 Residential Group, Nenh Ward, Bac Ninh City, Vietnam',
+                'profModal.p3': '<strong>Core Business:</strong> Automated &amp; semi-automated machine design, manufacturing of <strong>JIGs (inspection, taping, assembly)</strong> and <strong>precision machine parts</strong> per customer drawings.',
+                'profModal.p4': '<strong>Technical Capabilities:</strong> Auto/semi-auto machine design, 3-axis CNC milling, precision drilling/tapping, JIG &amp; Carrier fabrication, and 100% QC inspection (micrometers, dial gauges, 2D/profile measuring machines).',
+                'profModal.p5': '<strong>Key Materials:</strong> Aluminum (AL6061, A7075), Steel/Stainless Steel (S45C, SS400/Q235, SKD11, SUS304), Engineering Plastics &amp; Composites (ESD Bakelite, Durostone, POM, PU/Urethane, Anti-static Mica/PMMA).',
+                'profModal.printBtn': 'Print / Save PDF',
+                'profModal.closeBtn': 'Close',
+                'prodModal.matLabel': 'Materials:',
+                'prodModal.tolLabel': 'Tolerance:',
+                'prodModal.quoteBtn': 'Request a Quote for This Product',
+                'applyModal.title': 'Submit Job Application',
+                'applyModal.posPrefix': 'Position: ',
+                'applyModal.nameLabel': 'Full Name *',
+                'applyModal.namePh': 'Enter your full name',
+                'applyModal.phoneLabel': 'Phone Number *',
+                'applyModal.cvLabel': 'Email / CV Link',
+                'applyModal.cvPh': 'sunries29032017@gmail.com or CV URL',
+                'applyModal.submitBtn': 'Submit Application',
+                'toast.applyOk': 'Application submitted successfully! HR will contact you soon.',
+                'toast.reqFields': 'Please fill in all required fields (*).',
+                'toast.badEmail': 'Invalid email address.',
+                'toast.quoteOk': 'Quotation request sent! We will respond within 24 hours.'
+            },
+            ko: {
+                pageTitle: 'SUN RISES VINA CO., LTD. | 정밀 JIG 및 기계 부품 가공 전문',
+                'brand.tagline': '정밀 JIG 및 기계 부품 가공',
+                'nav.home': '홈',
+                'nav.cap': '생산 역량',
+                'nav.prod': '주요 제품',
+                'nav.news': '뉴스 및 활동',
+                'nav.jobs': '채용 정보',
+                'nav.contact': '문의하기',
+                'nav.quoteBtn': '견적 문의',
+                'nav.selectLang': '언어 선택 / Language',
+                'hero.badge': 'SUN RISES VINA CO., LTD. • 2017년 03월 29일 설립',
+                'hero.title': '<span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-brand-amber">JIG / 치공구</span> 및 정밀 기계 부품 가공 전문기업',
+                'hero.desc': '자동화 및 반자동 설비 설계, JIG(검사, 테이핑, 조립) 제작, 3축 CNC 밀링, 금속 및 ESD 엔지니어링 플라스틱 정밀 가공, 출하 전 100% 품질 검사를 수행합니다.',
+                'hero.btnCap': '생산 역량 보기',
+                'hero.btnQuote': '견적 요청하기',
+                'spec.header': '공장 설비 현황 • 박닌',
+                'spec.cnc': '3축 CNC 머시닝센터',
+                'spec.cncVal': '14대',
+                'spec.drill': '직립 드릴링 / 태핑기',
+                'spec.drillVal': '08대',
+                'spec.qc': '2D 및 윤곽 측정기',
+                'spec.qcVal': '02대 + 측정기 25종 이상',
+                'spec.matLabel': '주요 가공 소재:',
+                'stat.s1': '2017년 03월 29일 가동 시작',
+                'stat.s2': 'JIG 및 정밀 부품 프로젝트',
+                'stat.s3': '정밀 가공 공차',
+                'stat.s4': '납기 준수율',
+                'cap.sub': '전문 기술 및 설비',
+                'cap.title': '생산 역량',
+                'cap.desc': '자동·반자동 설비 설계, JIG 제작, 3축 CNC 가공 및 철저한 품질 관리 시스템을 갖추고 있습니다.',
+                'cap.c1Title': '자동 및 반자동 설비 설계',
+                'cap.c1Desc': '기구, 공압, 센서 설계 컨설팅부터 생산성 향상을 위한 맞춤형 자동화·반자동 설비 제작.',
+                'cap.c2Title': 'JIG 및 치공구 가공',
+                'cap.c2Desc': '생산 라인용 검사 JIG, 테이프 부착 JIG, 조립 JIG, Carrier 및 각종 치공구 제작.',
+                'cap.c3Title': '3축 CNC 정밀 밀링',
+                'cap.c3Desc': '복잡한 형상, 치공구 베이스 플레이트 및 고정밀 기계 부품의 정밀 CNC 가공.',
+                'cap.c4Title': '정밀 측정 및 QC',
+                'cap.c4Desc': '마이크로미터, 다이얼 게이지, 2D/윤곽 측정기를 활용한 출하 전 100% 전수 검사.',
+                'mat.title': '주요 강점 가공 소재',
+                'mat.col1': '소재 구분',
+                'mat.col2': '대표 재질 규격',
+                'mat.g1': '알루미늄 합금',
+                'mat.g2': '철강 및 스테인리스',
+                'mat.g3': '엔지니어링 플라스틱 및 복합재',
+                'eq.title': '보유 설비 및 검사 장비',
+                'eq.col1': '설비명',
+                'eq.col2': '수량',
+                'eq.col3': '비고',
+                'eq.r1': '3축 CNC 밀링 머신',
+                'eq.r1Note': '알루미늄, 철강, 엔지니어링 플라스틱 가공',
+                'eq.r2': '직립 드릴링 / 태핑기',
+                'eq.r2Note': '정밀 나사 태핑 및 핀 홀 가공',
+                'eq.r3': '2D / 윤곽 형상 측정기',
+                'eq.r3Note': 'QC 정밀 치수 및 윤곽 검사',
+                'eq.r4': '마이크로미터 및 다이얼 게이지',
+                'eq.r4Note': '매년 정기 교정 실시',
+                'prod.sub': '설계 및 가공 품목',
+                'prod.title': '주요 제품',
+                'prod.fAll': '전체',
+                'prod.fMachine': '자동 / 반자동 설비',
+                'prod.fJig': 'JIG / 치공구',
+                'prod.fPart': '기계 부품',
+                'prod.fCarrier': 'Carrier',
+                'prod.viewGallery': '상세 정보 및 사진 보기',
+                'prod.viewDetail': '상세 보기',
+                'p1.cat': '자동 / 반자동 설비',
+                'p1.title': '자동 및 반자동 설비 설계·제작',
+                'p1.short': '알루미늄 / 스틸 / SUS 프레임 • 동기화 정밀도: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p1.mat': 'AL6061 / S45C / SUS304 / 공압 - 센서',
+                'p1.desc': '조립, 테이프 부착 및 제품 검사 라인의 요구 사양에 맞춘 자동화 및 반자동 설비 맞춤형 설계·제작.',
+                'p2.cat': 'JIG / 치공구',
+                'p2.title': '검사 JIG (Inspection JIG)',
+                'p2.short': '소재: AL6061 / Durostone ESD • 정밀도: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p2.mat': 'AL6061 / Durostone ESD',
+                'p2.desc': '고정밀 위치 결정 핀을 적용하여 생산 라인에서 제품의 치수, 윤곽 및 품질을 정밀 검증하는 검사 치공구.',
+                'p3.cat': 'JIG / 치공구',
+                'p3.title': '테이핑 JIG (Tape JIG)',
+                'p3.short': '소재: AL6061 / POM • 정밀도: <strong class="text-brand-orange">±0.015 mm</strong>',
+                'p3.mat': 'AL6061 / POM / ESD 베이클라이트',
+                'p3.desc': '조립 공정에서 테이프 부착 작업을 빠르고 정확하게 지원하며 오차를 줄이고 정전기를 방지하는 위치 결정 JIG.',
+                'p4.cat': 'JIG / 치공구',
+                'p4.title': '조립 JIG (Assembly JIG)',
+                'p4.short': '소재: AL6061 / S45C / POM • 정밀도: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p4.mat': 'AL6061 / S45C / POM / ESD 베이클라이트',
+                'p4.desc': '견고한 클램핑 구조와 오조립 방지 설계로 기계 및 전자 부품의 조립 속도와 정확도를 높이는 치공구.',
+                'p5.cat': 'Carrier',
+                'p5.title': 'Carrier (캐리어)',
+                'p5.short': '소재: Durostone / ESD 베이클라이트 • 정밀도: <strong class="text-brand-orange">±0.02 mm</strong>',
+                'p5.mat': 'Durostone / ESD 베이클라이트 / AL6061',
+                'p5.desc': 'SMT 및 조립 라인에서 높은 내열성과 정전기 방지 기능으로 치수 안정성을 유지하는 이송 트레이(Carrier).',
+                'p6.cat': '기계 부품',
+                'p6.title': '정밀 기계 부품',
+                'p6.short': '소재: AL6061 / S45C / SUS304 • 정밀도: <strong class="text-brand-orange">±0.01 mm</strong>',
+                'p6.mat': 'AL6061 / S45C / SKD11 / SUS304',
+                'p6.desc': '고객 도면에 따라 3축 CNC 밀링으로 가공하여 생산 설비의 엄격한 조립 공차를 만족하는 정밀 부품.',
+                'news.sub': '최신 소식',
+                'news.title': '뉴스 및 활동',
+                'news.n1Tag': '회사 소식',
+                'news.n1Title': '연말 JIG 수주 대응을 위한 3축 CNC 밀링 라인 증설',
+                'news.n1Desc': 'Sun Rises Vina는 FDI 고객사의 납기 단축을 위해 신규 설비를 도입하고 공정을 최적화했습니다.',
+                'news.n2Tag': '품질 기준',
+                'news.n2Title': '검사 JIG에 대한 100% QC 전수 검사 프로세스 운영',
+                'news.n2Desc': '출하 전 모든 부품은 마이크로미터, 다이얼 게이지 및 2D 측정기로 정밀 검증을 거칩니다.',
+                'news.n3Tag': '기술 소재',
+                'news.n3Title': '전자 치공구 가공에서의 ESD 베이클라이트 및 Durostone 활용',
+                'news.n3Desc': '주요 엔지니어링 플라스틱의 정전기 방지 성능, 내열성 및 치수 안정성 비교 분석.',
+                'jobs.sub': '채용 안내',
+                'jobs.title': '인재 채용',
+                'jobs.j1Meta': '정규직 • 모집인원: 02명',
+                'jobs.j1Title': 'JIG 및 자동화 설비 기구설계 엔지니어',
+                'jobs.j1Desc': '급여: <strong>1,500만 ~ 2,500만 VND/월</strong> • AutoCAD, SolidWorks 능숙자.',
+                'jobs.j2Meta': '정규직 • 모집인원: 04명',
+                'jobs.j2Title': '3축 CNC 프로그래밍 / 오퍼레이터',
+                'jobs.j2Desc': '급여: <strong>1,200만 ~ 1,800만 VND/월</strong> • 도면 해독 가능자, Mastercam 활용 가능자 우대.',
+                'jobs.j3Meta': '정규직 • 모집인원: 02명',
+                'jobs.j3Title': 'QC / QA 품질관리 사원',
+                'jobs.j3Desc': '급여: <strong>1,000만 ~ 1,500만 VND/월</strong> • 마이크로미터, 다이얼 게이지, 2D 측정기 사용 능숙자.',
+                'jobs.applyBtn': '지금 지원하기',
+                'contact.sub': '비즈니스 문의',
+                'contact.title': '견적 및 상담 문의',
+                'contact.desc': '<strong>SUN RISES VINA CO., LTD.</strong>는 도면 검토부터 자동화·반자동 설비 설계, JIG(검사, 테이핑, 조립) 및 정밀 부품 가공까지 최적의 비용으로 신속하게 지원합니다.',
+                'contact.addrLabel': '주소',
+                'contact.addrVal': '베트남 박닌성 박닌시 넨동 다오응안2 주거단지 8번지 (Số 8, TDP Đạo Ngạn 2, P. Nếnh, TP. Bắc Ninh)',
+                'contact.estLabel': '설립일',
+                'contact.hotlineLabel': '핫라인',
+                'contact.hoursLabel': '근무 시간',
+                'contact.hoursVal': '월요일 – 토요일: 08:00 – 17:30',
+                'contact.callBtn': '전화: Mr. Hòa 0918618526',
+                'contact.mailBtn': '빠른 이메일 보내기',
+                'form.title': '견적 요청서 작성',
+                'form.nameLabel': '성함 *',
+                'form.namePh': '홍길동',
+                'form.phoneLabel': '연락처 *',
+                'form.emailLabel': '이메일 *',
+                'form.typeLabel': '관심 품목',
+                'form.opt1': '자동 및 반자동 설비 설계',
+                'form.opt2': '검사 JIG',
+                'form.opt3': '테이핑 JIG',
+                'form.opt4': '조립 JIG',
+                'form.opt5': 'Carrier (캐리어)',
+                'form.opt6': '정밀 기계 부품',
+                'form.opt7': '기타 문의',
+                'form.msgLabel': '요청 내용 *',
+                'form.msgPh': '재질, 수량, 기술 요구사항 등을 입력해 주세요...',
+                'form.submit': '견적 요청 보내기',
+                'footer.profileBtn': '회사 소개서 (지명원)',
+                'footer.quickQuote': '빠른 견적 문의',
+                'footer.copy': '© 2026 SUN RISES VINA CO., LTD. • 설립일: 2017-03-29',
+                'profModal.title': '회사 소개서 (COMPANY PROFILE)',
+                'profModal.p1': '<strong>설립일:</strong> 2017-03-29 (2017년 03월 29일)',
+                'profModal.p2': '<strong>주소:</strong> Số 8, Tổ dân phố Đạo Ngạn 2, Phường Nếnh, Thành Phố Bắc Ninh, Việt Nam',
+                'profModal.p3': '<strong>핵심 사업 분야:</strong> 고객 도면 기반 자동화 및 반자동 설비 설계, <strong>JIG(검사, 테이핑, 조립 치공구)</strong> 및 <strong>정밀 기계 부품</strong> 가공.',
+                'profModal.p4': '<strong>기술 역량:</strong> 자동·반자동 설비 설계, 3축 CNC 밀링, 정밀 드릴링/태핑, JIG 및 Carrier 제작, 출하 전 100% QC 검사(마이크로미터, 다이얼 게이지, 2D/윤곽 측정기).',
+                'profModal.p5': '<strong>주요 가공 소재:</strong> 알루미늄(AL6061, A7075), 철강/스테인리스(S45C, SS400/Q235, SKD11, SUS304), 엔지니어링 플라스틱 및 복합재(ESD 베이클라이트, Durostone, POM, PU/우레탄, 대전방지 아크릴/PMMA).',
+                'profModal.printBtn': '인쇄 / PDF 저장',
+                'profModal.closeBtn': '닫기',
+                'prodModal.matLabel': '가공 소재:',
+                'prodModal.tolLabel': '가공 정밀도:',
+                'prodModal.quoteBtn': '이 제품 견적 문의하기',
+                'applyModal.title': '입사 지원서 제출',
+                'applyModal.posPrefix': '지원 직무: ',
+                'applyModal.nameLabel': '성함 *',
+                'applyModal.namePh': '성함을 입력하세요',
+                'applyModal.phoneLabel': '연락처 *',
+                'applyModal.cvLabel': '이메일 / 이력서 링크',
+                'applyModal.cvPh': 'sunries29032017@gmail.com 또는 이력서 URL',
+                'applyModal.submitBtn': '지원서 제출하기',
+                'toast.applyOk': '입사 지원이 완료되었습니다! 인사팀에서 곧 연락드리겠습니다.',
+                'toast.reqFields': '필수 입력 항목(*)을 모두 입력해 주세요.',
+                'toast.badEmail': '올바른 이메일 주소를 입력해 주세요.',
+                'toast.quoteOk': '견적 요청이 접수되었습니다! 24시간 이내에 회신드리겠습니다.'
+            },
+            zh: {
+                pageTitle: 'SUN RISES VINA CO., LTD. | 精密治具(JIG)与机械零件加工',
+                'brand.tagline': '精密治具(JIG)与机械零件加工',
+                'nav.home': '首页',
+                'nav.cap': '生产能力',
+                'nav.prod': '代表产品',
+                'nav.news': '新闻动态',
+                'nav.jobs': '人才招聘',
+                'nav.contact': '联系我们',
+                'nav.quoteBtn': '立即询价',
+                'nav.selectLang': '选择语言 / Language',
+                'hero.badge': 'SUN RISES VINA CO., LTD. • 成立于 2017年03月29日',
+                'hero.title': '专业精密 <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-brand-amber">JIG / 工装治具</span> 与机械零件加工',
+                'hero.desc': '专注于全自动及半自动设备设计、治具制造（检测、贴胶带、组装）、三轴CNC铣削以及金属与ESD防静电工程塑料加工，出厂前100%品质全检。',
+                'hero.btnCap': '查看生产能力',
+                'hero.btnQuote': '申请报价',
+                'spec.header': '车间配置 • 北宁工厂',
+                'spec.cnc': '三轴CNC加工中心',
+                'spec.cncVal': '14 台',
+                'spec.drill': '立式钻床 / 攻丝机',
+                'spec.drillVal': '08 台',
+                'spec.qc': '2D影像及轮廓测量仪',
+                'spec.qcVal': '02 台 + 25套以上量具',
+                'spec.matLabel': '常备材料：',
+                'stat.s1': '自 2017/03/29 正式运营',
+                'stat.s2': '治具及精密零件交付项目',
+                'stat.s3': '精密加工公差',
+                'stat.s4': '准时交货率',
+                'cap.sub': '专业技术与设备',
+                'cap.title': '生产能力',
+                'cap.desc': '全自动与半自动设备设计、精密治具制造、三轴CNC数控铣削及严格的质量检测体系。',
+                'cap.c1Title': '全自动与半自动设备设计',
+                'cap.c1Desc': '提供机械、气动、传感器方案设计咨询及定制化自动/半自动设备制造，全面提升产线效率。',
+                'cap.c2Title': 'JIG / 工装治具加工',
+                'cap.c2Desc': '制造检测治具、贴胶带治具、组装治具、Carrier载具及各类生产线专用夹具。',
+                'cap.c3Title': '三轴CNC精密铣削',
+                'cap.c3Desc': '高精度加工复杂轮廓曲面、工装底板及高公差要求的精密机械零部件。',
+                'cap.c4Title': '精密测量与QC品控',
+                'cap.c4Desc': '配备千分尺、百分表、2D/轮廓测量仪，所有产品出厂前均经过100%全检。',
+                'mat.title': '优势加工材料',
+                'mat.col1': '材料类别',
+                'mat.col2': '代表牌号',
+                'mat.g1': '铝合金',
+                'mat.g2': '钢材与不锈钢',
+                'mat.g3': '工程塑料与复合材料',
+                'eq.title': '生产及检测设备清单',
+                'eq.col1': '设备名称',
+                'eq.col2': '数量',
+                'eq.col3': '备注',
+                'eq.r1': '三轴CNC数控铣床',
+                'eq.r1Note': '加工铝合金、钢材及工程塑料',
+                'eq.r2': '立式钻床 / 攻丝机',
+                'eq.r2Note': '精密攻牙及定位销孔加工',
+                'eq.r3': '2D影像 / 轮廓测量仪',
+                'eq.r3Note': 'QC尺寸与轮廓精度全检',
+                'eq.r4': '千分尺与百分表量具组',
+                'eq.r4Note': '每年定期第三方计量校准',
+                'prod.sub': '设计与加工目录',
+                'prod.title': '代表产品',
+                'prod.fAll': '全部',
+                'prod.fMachine': '全自动 / 半自动设备',
+                'prod.fJig': 'JIG / 工装治具',
+                'prod.fPart': '机械零件',
+                'prod.fCarrier': 'Carrier 载具',
+                'prod.viewGallery': '查看详情与实拍图',
+                'prod.viewDetail': '查看详情',
+                'p1.cat': '全自动 / 半自动设备',
+                'p1.title': '全自动与半自动设备设计制造',
+                'p1.short': '铝型材 / 钢材 / 不锈钢机架 • 同步精度：<strong class="text-brand-orange">±0.01 mm</strong>',
+                'p1.mat': 'AL6061 / S45C / SUS304 / 气动与传感器',
+                'p1.desc': '根据客户产线需求定制设计与制造全自动、半自动设备，适用于组装、贴胶带及成品/半成品检测工序。',
+                'p2.cat': 'JIG / 工装治具',
+                'p2.title': '检测治具 (Inspection JIG)',
+                'p2.short': '材料：AL6061 / 合成石 ESD • 精度：<strong class="text-brand-orange">±0.01 mm</strong>',
+                'p2.mat': 'AL6061 / Durostone合成石 ESD',
+                'p2.desc': '配备高精度定位销的专用检测工装，用于在生产线上快速管控产品尺寸、轮廓及外观质量。',
+                'p3.cat': 'JIG / 工装治具',
+                'p3.title': '贴胶带治具 (Tape JIG)',
+                'p3.short': '材料：AL6061 / POM • 精度：<strong class="text-brand-orange">±0.015 mm</strong>',
+                'p3.mat': 'AL6061 / POM / 防静电电木',
+                'p3.desc': '精确定位辅助贴胶带作业，大幅提升贴附一致性、减少偏移误差并具备防静电保护性能。',
+                'p4.cat': 'JIG / 工装治具',
+                'p4.title': '组装治具 (Assembly JIG)',
+                'p4.short': '材料：AL6061 / S45C / POM • 精度：<strong class="text-brand-orange">±0.01 mm</strong>',
+                'p4.mat': 'AL6061 / S45C / POM / 防静电电木',
+                'p4.desc': '适用于机械及电子元器件装配，具备稳固夹紧机构与防呆定位设计，显著提高组装效率。',
+                'p5.cat': 'Carrier 载具',
+                'p5.title': 'Carrier 载具',
+                'p5.short': '材料：合成石 / 防静电电木 • 精度：<strong class="text-brand-orange">±0.02 mm</strong>',
+                'p5.mat': 'Durostone合成石 / 防静电电木 / AL6061',
+                'p5.desc': '防静电、耐高温托盘与传输载具，确保在SMT贴片及组装产线上的长期尺寸稳定性。',
+                'p6.cat': '机械零件',
+                'p6.title': '精密机械零件',
+                'p6.short': '材料：AL6061 / S45C / SUS304 • 精度：<strong class="text-brand-orange">±0.01 mm</strong>',
+                'p6.mat': 'AL6061 / S45C / SKD11 / SUS304',
+                'p6.desc': '严格按客户工程图纸进行三轴CNC精密铣削加工，满足自动化产线严苛的装配公差要求。',
+                'news.sub': '最新动态',
+                'news.title': '新闻与活动',
+                'news.n1Tag': '公司动态',
+                'news.n1Title': '扩建三轴CNC加工产线，全力保障年底治具订单交付',
+                'news.n1Desc': 'Sun Rises Vina 增购加工设备并优化排产流程，进一步缩短外资（FDI）客户的交货周期。',
+                'news.n2Tag': '品质标准',
+                'news.n2Title': '检测治具严格执行出厂前100% QC全检流程',
+                'news.n2Desc': '每一件产品交付前均使用千分尺、百分表及2D影像测量仪进行严格尺寸校验。',
+                'news.n3Tag': '工程材料',
+                'news.n3Title': '防静电电木与合成石在电子工装治具中的应用优势',
+                'news.n3Desc': '深入解析主流工程塑料在防静电性能、耐高温及尺寸稳定性方面的特点。',
+                'jobs.sub': '职业发展',
+                'jobs.title': '人才招聘',
+                'jobs.j1Meta': '全职 • 招聘人数：02名',
+                'jobs.j1Title': '治具及自动化设备机械设计工程师',
+                'jobs.j1Desc': '薪资：<strong>1500万 - 2500万 越南盾/月</strong> • 熟练使用 AutoCAD、SolidWorks。',
+                'jobs.j2Meta': '全职 • 招聘人数：04名',
+                'jobs.j2Title': '三轴CNC编程 / 操机技术员',
+                'jobs.j2Desc': '薪资：<strong>1200万 - 1800万 越南盾/月</strong> • 能看懂机械图纸，熟练使用 Mastercam 优先。',
+                'jobs.j3Meta': '全职 • 招聘人数：02名',
+                'jobs.j3Title': 'QC / QA 品质检验员',
+                'jobs.j3Desc': '薪资：<strong>1000万 - 1500万 越南盾/月</strong> • 熟练使用千分尺、百分表及2D测量仪。',
+                'jobs.applyBtn': '立即应聘',
+                'contact.sub': '联系合作',
+                'contact.title': '联系与报价',
+                'contact.desc': '<strong>SUN RISES VINA CO., LTD.</strong> 随时为您提供图纸评估、自动/半自动设备设计、JIG治具（检测、贴胶带、组装）及精密零件加工的最优报价方案。',
+                'contact.addrLabel': '公司地址',
+                'contact.addrVal': '越南北宁省北宁市宁坊道岸2居民组8号 (Số 8, TDP Đạo Ngạn 2, P. Nếnh, TP. Bắc Ninh, Việt Nam)',
+                'contact.estLabel': '成立日期',
+                'contact.hotlineLabel': '服务热线',
+                'contact.hoursLabel': '工作时间',
+                'contact.hoursVal': '周一至周六：08:00 – 17:30',
+                'contact.callBtn': '致电：Mr. Hòa 0918618526',
+                'contact.mailBtn': '快速发送邮件',
+                'form.title': '提交询价需求',
+                'form.nameLabel': '您的姓名 *',
+                'form.namePh': '张先生 / 李女士',
+                'form.phoneLabel': '联系电话 *',
+                'form.emailLabel': '电子邮箱 *',
+                'form.typeLabel': '咨询项目类别',
+                'form.opt1': '全自动与半自动设备设计',
+                'form.opt2': '检测治具 (Inspection JIG)',
+                'form.opt3': '贴胶带治具 (Tape JIG)',
+                'form.opt4': '组装治具 (Assembly JIG)',
+                'form.opt5': 'Carrier 载具',
+                'form.opt6': '精密机械零件',
+                'form.opt7': '其他需求',
+                'form.msgLabel': '详细需求说明 *',
+                'form.msgPh': '请简述材料要求、采购数量及技术规格...',
+                'form.submit': '发送询价请求',
+                'footer.profileBtn': '公司资质简介',
+                'footer.quickQuote': '快速询价',
+                'footer.copy': '© 2026 SUN RISES VINA CO., LTD. • 成立日期：2017-03-29',
+                'profModal.title': '公司能力简介 (COMPANY PROFILE)',
+                'profModal.p1': '<strong>成立日期：</strong> 2017-03-29 (2017年03月29日)',
+                'profModal.p2': '<strong>公司地址：</strong> Số 8, Tổ dân phố Đạo Ngạn 2, Phường Nếnh, Thành Phố Bắc Ninh, Việt Nam',
+                'profModal.p3': '<strong>核心业务：</strong> 全自动与半自动设备设计制造，按客户图纸加工各类 <strong>JIG治具（检测、贴胶带、组装）</strong> 及 <strong>精密机械零件</strong>。',
+                'profModal.p4': '<strong>技术实力：</strong> 自动化/半自动化设备研发、三轴CNC精密铣削、精密钻孔攻丝、治具及Carrier制造、出厂前100% QC检测（千分尺、百分表、2D/轮廓测量仪）。',
+                'profModal.p5': '<strong>常备材料：</strong> 铝合金（AL6061、A7075）、钢材/不锈钢（S45C、SS400/Q235、SKD11、SUS304）、工程塑料与复合材料（防静电电木、Durostone合成石、POM、PU聚氨酯、防静电亚克力/PMMA）。',
+                'profModal.printBtn': '打印 / 保存 PDF',
+                'profModal.closeBtn': '关闭',
+                'prodModal.matLabel': '适用材料：',
+                'prodModal.tolLabel': '加工精度：',
+                'prodModal.quoteBtn': '咨询此产品报价',
+                'applyModal.title': '提交求职申请',
+                'applyModal.posPrefix': '应聘职位：',
+                'applyModal.nameLabel': '姓名 *',
+                'applyModal.namePh': '请输入您的姓名',
+                'applyModal.phoneLabel': '联系电话 *',
+                'applyModal.cvLabel': '邮箱 / 简历链接',
+                'applyModal.cvPh': 'sunries29032017@gmail.com 或简历网址',
+                'applyModal.submitBtn': '提交应聘信息',
+                'toast.applyOk': '求职信息提交成功！人事部门将尽快与您联系。',
+                'toast.reqFields': '请完整填写所有必填项 (*)。',
+                'toast.badEmail': '电子邮箱格式不正确。',
+                'toast.quoteOk': '询价请求已成功发送！我们将在24小时内回复您。'
+            }
+        };
+
+        const PRODUCT_META = {
+            p1: { tol: '±0.01 mm', images: ['image_b7ed38.png', 'image_b7ed77.jpg', 'image_b7f045.png'] },
+            p2: { tol: '±0.01 mm', images: [] },
+            p3: { tol: '±0.015 mm', images: [] },
+            p4: { tol: '±0.01 mm', images: [] },
+            p5: { tol: '±0.02 mm', images: [] },
+            p6: { tol: '±0.01 mm', images: [] }
+        };
+
+        let currentLang = localStorage.getItem('srv_lang') || 'vi';
+        let currentApplyKey = '';
+
+        function t(key) {
+            return (I18N[currentLang] && I18N[currentLang][key]) || I18N.vi[key] || key;
+        }
+
+        function applyLanguage(lang) {
+            if (!I18N[lang]) lang = 'vi';
+            currentLang = lang;
+            localStorage.setItem('srv_lang', lang);
+            document.documentElement.lang = lang;
+            document.title = t('pageTitle');
+
+            // Cập nhật nút cờ hiện tại
+            document.getElementById('current-flag').innerHTML = FLAGS[lang];
+            document.getElementById('current-lang-label').textContent = LANG_NAMES[lang];
+
+            // Đánh dấu mục đang chọn trong dropdown
+            document.querySelectorAll('.lang-option').forEach(btn => {
+                const isSelected = btn.getAttribute('data-lang') === lang;
+                const check = btn.querySelector('.lang-check');
+                if (check) check.classList.toggle('hidden', !isSelected);
+                if (btn.classList.contains('border')) {
+                    btn.classList.toggle('border-brand-orange', isSelected);
+                    btn.classList.toggle('bg-orange-50/40', isSelected);
+                }
+            });
+
+            // Dịch văn bản thuần (textContent)
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                el.textContent = t(key);
+            });
+
+            // Dịch văn bản có chứa thẻ HTML định dạng (innerHTML)
+            document.querySelectorAll('[data-i18n-html]').forEach(el => {
+                const key = el.getAttribute('data-i18n-html');
+                el.innerHTML = t(key);
+            });
+
+            // Dịch placeholder
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                el.setAttribute('placeholder', t(key));
+            });
+
+            // Cập nhật lại tiêu đề vị trí ứng tuyển nếu modal đang mở
+            if (currentApplyKey) {
+                document.getElementById('apply-position').textContent = t('applyModal.posPrefix') + t('jobs.' + currentApplyKey);
+            }
+        }
+
+        // Sự kiện Dropdown Ngôn ngữ
+        const langBtn = document.getElementById('lang-dropdown-btn');
+        const langMenu = document.getElementById('lang-dropdown-menu');
+        langBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            langMenu.classList.toggle('hidden');
+        });
+        document.addEventListener('click', (e) => {
+            if (!document.getElementById('lang-dropdown-wrapper').contains(e.target)) {
+                langMenu.classList.add('hidden');
+            }
+        });
+        document.querySelectorAll('.lang-option').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const selected = btn.getAttribute('data-lang');
+                applyLanguage(selected);
+                langMenu.classList.add('hidden');
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Menu Mobile
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        // Bộ lọc sản phẩm
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-brand-orange', 'text-white', 'shadow-md');
+                    b.classList.add('bg-slate-100', 'text-slate-700');
+                });
+                btn.classList.add('bg-brand-orange', 'text-white', 'shadow-md');
+                btn.classList.remove('bg-slate-100', 'text-slate-700');
+
+                const filter = btn.getAttribute('data-filter');
+                productCards.forEach(card => {
+                    const cat = card.getAttribute('data-category');
+                    card.style.display = (filter === 'all' || filter === cat) ? 'flex' : 'none';
+                });
+            });
+        });
+
+        // Toast thông báo (không dùng alert())
+        let toastTimer;
+        function showToast(msg, isError = false) {
+            const toast = document.getElementById('toast');
+            const icon = document.getElementById('toast-icon');
+            document.getElementById('toast-msg').textContent = msg;
+            icon.className = isError ? 'fa-solid fa-circle-exclamation text-amber-400 text-lg' : 'fa-solid fa-circle-check text-emerald-400 text-lg';
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3500);
+        }
+
+        // Modal Hồ sơ năng lực
+        function openProfileModal() {
+            const m = document.getElementById('profile-modal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+        function closeProfileModal() {
+            const m = document.getElementById('profile-modal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        // Modal Chi tiết sản phẩm (đa ngôn ngữ)
+        function openProductModalByKey(key) {
+            const meta = PRODUCT_META[key] || { tol: '±0.01 mm', images: [] };
+            const title = t(key + '.title');
+            const cat = t(key + '.cat');
+            const mat = t(key + '.mat');
+            const desc = t(key + '.desc');
+            const images = meta.images;
+
+            document.getElementById('pm-title').textContent = title;
+            document.getElementById('pm-cat').textContent = cat;
+            document.getElementById('pm-mat').textContent = mat;
+            document.getElementById('pm-tol').textContent = meta.tol;
+            document.getElementById('pm-desc').textContent = desc;
+
+            const gallery = document.getElementById('pm-gallery');
+            const mainImg = document.getElementById('pm-main-img');
+            const thumbs = document.getElementById('pm-thumbs');
+            thumbs.innerHTML = '';
+
+            if (Array.isArray(images) && images.length > 0) {
+                gallery.classList.remove('hidden');
+                mainImg.src = images[0];
+                mainImg.alt = title;
+
+                images.forEach((src, idx) => {
+                    const thumbBtn = document.createElement('button');
+                    thumbBtn.type = 'button';
+                    thumbBtn.className = `w-16 h-14 rounded-lg border overflow-hidden p-1 shrink-0 transition ${idx === 0 ? 'border-brand-orange ring-2 ring-brand-orange/30 bg-orange-50/30' : 'border-slate-200 bg-white hover:border-slate-400'}`;
+                    thumbBtn.innerHTML = `<img src="${src}" alt="${title} - ${idx + 1}" class="w-full h-full object-contain">`;
+                    thumbBtn.addEventListener('click', () => {
+                        mainImg.src = src;
+                        thumbs.querySelectorAll('button').forEach(b => {
+                            b.className = 'w-16 h-14 rounded-lg border overflow-hidden p-1 shrink-0 transition border-slate-200 bg-white hover:border-slate-400';
+                        });
+                        thumbBtn.className = 'w-16 h-14 rounded-lg border overflow-hidden p-1 shrink-0 transition border-brand-orange ring-2 ring-brand-orange/30 bg-orange-50/30';
+                    });
+                    thumbs.appendChild(thumbBtn);
+                });
+            } else {
+                gallery.classList.add('hidden');
+                mainImg.removeAttribute('src');
+            }
+
+            const m = document.getElementById('product-modal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+        function closeProductModal() {
+            const m = document.getElementById('product-modal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        // Modal Ứng tuyển (đa ngôn ngữ)
+        function openApplyModalByKey(jobKey) {
+            currentApplyKey = jobKey;
+            document.getElementById('apply-position').textContent = t('applyModal.posPrefix') + t('jobs.' + jobKey);
+            const m = document.getElementById('apply-modal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+        function closeApplyModal() {
+            const m = document.getElementById('apply-modal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+        document.getElementById('apply-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            e.target.reset();
+            closeApplyModal();
+            showToast(t('toast.applyOk'));
+        });
+
+        // Kiểm tra dữ liệu đầu vào (validation) cho Form liên hệ
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('c-name').value.trim();
+            const phone = document.getElementById('c-phone').value.trim();
+            const email = document.getElementById('c-email').value.trim();
+            const msg = document.getElementById('c-msg').value.trim();
+
+            if (!name || !phone || !email || !msg) {
+                showToast(t('toast.reqFields'), true);
+                return;
+            }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                showToast(t('toast.badEmail'), true);
+                return;
+            }
+            e.target.reset();
+            showToast(t('toast.quoteOk'));
+        });
+
+        // Hiệu ứng xuất hiện khi cuộn
+        const reveals = document.querySelectorAll('.reveal');
+        function checkReveal() {
+            const trigger = window.innerHeight * 0.9;
+            reveals.forEach(el => {
+                if (el.getBoundingClientRect().top < trigger) el.classList.add('active');
+            });
+        }
+        window.addEventListener('scroll', checkReveal);
+        window.addEventListener('load', () => {
+            applyLanguage(currentLang);
+            checkReveal();
+        });
+    </script>
+</body>
+</html>
